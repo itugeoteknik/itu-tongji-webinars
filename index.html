@@ -2071,7 +2071,6 @@
             <li><a href="#hero" data-i18n="navHome">Ana Sayfa</a></li>
             <li><a href="#hakkinda" data-i18n="navAbout">Hakkında</a></li>
             <li><a href="#program" data-i18n="navProgram">2026/2027 Programı</a></li>
-            <li><a href="#afisler" data-i18n="navPosters">Afişler</a></li>
             <li><a href="#kayitlar" data-i18n="navRecordings">Kayıtlar &amp; Arşiv</a></li>
             <li><a href="#iletisim" data-i18n="navContact">İletişim</a></li>
         </ul>
@@ -2096,7 +2095,6 @@
             <li><a href="#hero" data-i18n="navHome">Ana Sayfa</a></li>
             <li><a href="#hakkinda" data-i18n="navAbout">Hakkında</a></li>
             <li><a href="#program" data-i18n="navProgram">2026/2027 Programı</a></li>
-            <li><a href="#afisler" data-i18n="navPosters">Afişler</a></li>
             <li><a href="#kayitlar" data-i18n="navRecordings">Kayıtlar &amp; Arşiv</a></li>
             <li><a href="#iletisim" data-i18n="navContact">İletişim</a></li>
             <li><a href="#" id="mobileZoomBtn" target="_blank" rel="noopener" class="gold" data-i18n="navZoom">Zoom'a Katıl →</a></li>
@@ -2334,30 +2332,8 @@
         </div>
     </section>
 
-    <!-- ═══════════════ KONUŞMACI AFİŞLERİ GALERİSİ ═══════════════ -->
-    <section class="section" id="afisler">
-        <div class="container">
-            <div class="section-head reveal">
-                <span class="section-label" data-i18n="postersLabel">Görsel Duyurular</span>
-                <h2 class="section-title" data-i18n="postersTitle">Konuşmacı <em>Afişleri</em></h2>
-                <p class="section-lead" data-i18n="postersLead">
-                    Seminer duyuru afişlerini yüksek çözünürlüklü olarak inceleyebilir ve paylaşmak üzere indirebilirsiniz.
-                </p>
-            </div>
-
-            <div class="posters-grid" id="postersGrid"></div>
-
-            <div class="gallery-toggle-wrap">
-                <button type="button" class="btn-secondary" id="toggleAllPostersBtn" onclick="toggleAllPosters()">
-                    <i class="fas fa-images"></i>
-                    <span id="toggleAllPostersLabel" data-i18n="showAllPosters">Tüm 2026/2027 Afişlerini Göster</span>
-                </button>
-            </div>
-        </div>
-    </section>
-
     <!-- ═══════════════ GEÇMİŞ SEMİNER KAYITLARI & 2025/2026 ARŞİVİ ═══════════════ -->
-    <section class="section alt" id="kayitlar">
+    <section class="section" id="kayitlar">
         <div class="container">
             <div class="section-head reveal">
                 <span class="section-label" data-i18n="recLabel">Video Arşivi &amp; Geçmiş Seriler</span>
@@ -2437,7 +2413,6 @@
                         <ul>
                             <li><a href="#hakkinda" data-i18n="navAbout">Hakkında</a></li>
                             <li><a href="#program" data-i18n="navProgram">2026/2027 Programı</a></li>
-                            <li><a href="#afisler" data-i18n="navPosters">Konuşmacı Afişleri</a></li>
                             <li><a href="#kayitlar" data-i18n="navRecordings">Kayıtlar &amp; Arşiv</a></li>
                         </ul>
                     </div>
@@ -2709,7 +2684,6 @@
                     el.innerHTML = I18N[currentLang][key];
                 }
             });
-            document.getElementById('toggleAllPostersLabel').textContent = showAllPostersState ? t('showFeaturedPosters') : t('showAllPosters');
         }
 
         function setLang(lang) {
@@ -3009,7 +2983,6 @@
             });
             renderHeroAndCountdown();
             renderProgram();
-            renderPosters();
             renderArchiveAndRecordings();
         }
 
