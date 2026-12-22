@@ -11,11 +11,11 @@
  *     butonuna dönüşür ve YouTube videoları sayfa içi oynatıcıda açılır.
  *
  *  2) Yeni Konuşmacı Afişi Eklemek İçin:
- *     Görseli "afisler/" klasörüne koyun ve ilgili seminerin "poster" alanını
- *     güncelleyin (ör. poster: "afisler/yeni-afis.jpeg", isFeaturedPoster: true).
+ *     Görseli "" klasörüne koyun ve ilgili seminerin "poster" alanını
+ *     güncelleyin (ör. poster: "yeni-afis.jpeg", isFeaturedPoster: true).
  *
  *  3) Yeni Özgeçmiş & Özet PDF'si Eklemek İçin:
- *     PDF'yi "ozgecmisler/" klasörüne koyun veya İTÜ web bağlantısını "pdfUrl"
+ *     PDF'yi "" klasörüne koyun veya İTÜ web bağlantısını "pdfUrl"
  *     alanına yazın.
  * ═══════════════════════════════════════════════════════════════════════════
  */
@@ -115,10 +115,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Investigates the static and dynamic mechanical properties of UHPC with varying fiber contents and types through Split Hopkinson Pressure Bar (SHPB) testing and 3D mesoscale numerical simulations.",
     bioTr: "Tongji Üniversitesi Afet Azaltma Devlet Anahtar Laboratuvarı Müdür Yardımcısı; Stanford Global Top %2 bilim insanı, 7 monografi ve 290 SCI makale yazarı.",
     bioEn: "Deputy Director at the State Key Laboratory of Disaster Reduction in Civil Engineering, Tongji University; author of 7 monographs and 290+ SCI journal papers.",
-    photo: "assets/speakers/2026-12-09-wu-hao.jpg",
-    poster: "afisler/2026-12-09-wu-hao.jpeg",
+    photo: "2026-12-09-wu-hao.jpg",
+    poster: "2026-12-09-wu-hao.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2026-12-09-wu-hao.pdf",
+    pdfUrl: "2026-12-09-wu-hao.pdf",
     videoUrl: ""
   },
   {
@@ -140,10 +140,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Presents a priority-driven scheduling optimization framework integrating linear programming for contractor financing costs with daily resource leveling under progress-payment constraints.",
     bioTr: "İTÜ İnşaat Mühendisliği Bölümü Araştırma Görevlisi Doktor; Illinois Institute of Technology eski Fulbright araştırmacısı.",
     bioEn: "Ph.D. Research Assistant at ITU Department of Civil Engineering; former Fulbright Visiting Researcher at Illinois Institute of Technology.",
-    photo: "assets/speakers/2026-12-16-firat-dogu-akin.jpg",
-    poster: "afisler/2026-12-16-firat-dogu-akin.jpeg",
+    photo: "2026-12-16-firat-dogu-akin.jpg",
+    poster: "2026-12-16-firat-dogu-akin.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2026-12-16-firat-dogu-akin.pdf",
+    pdfUrl: "2026-12-16-firat-dogu-akin.pdf",
     videoUrl: ""
   },
   {
@@ -165,10 +165,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Connects seismic wall failure mechanisms observed in the 1985 Chile and 2010–2011 Canterbury earthquakes—including reinforcement curtailment and higher-mode moment amplification in tall RC walls—with low-damage self-centring coupling beam design strategies suitable for both cast-in-situ and precast construction.",
     bioTr: "Tongji Üniversitesi İnşaat Mühendisliği Fakültesi doktora sonrası araştırmacısı; doktorasını University of Auckland (Yeni Zelanda), yüksek lisansını UCL (İngiltere)'de tamamlamıştır. Shanghai Pujiang Talent Programme ödülü sahibi ve Bulletin of Earthquake Engineering konuk editörüdür.",
     bioEn: "Postdoctoral Researcher in the College of Civil Engineering at Tongji University; PhD from the University of Auckland and MSc from University College London (UCL). Recipient of the Shanghai Pujiang Talent Programme and Guest Editor for the Bulletin of Earthquake Engineering.",
-    photo: "assets/speakers/2026-12-30-tian-hua-deng.jpg",
-    poster: "afisler/2026-12-30-tian-hua-deng.jpeg",
+    photo: "2026-12-30-tian-hua-deng.jpg",
+    poster: "2026-12-30-tian-hua-deng.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2026-12-30-tian-hua-deng.pdf",
+    pdfUrl: "2026-12-30-tian-hua-deng.pdf",
     videoUrl: ""
   },
   {
@@ -190,10 +190,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Shares experimental insights on liquefaction and soil-pile-structure interaction from ITU's ETILam laminar box tests alongside integrated research and education schemes for earthquake-resistant geotechnical design.",
     bioTr: "İTÜ İnşaat Mühendisliği Öğretim Üyesi ve Afet Yönetimi Enstitüsü Müdür Yardımcısı; 2014 ASCE Thomas Middlebrooks Ödülü sahibi.",
     bioEn: "Associate Professor at ITU Department of Civil Engineering & Vice Director of ITU Disaster Management Institute; recipient of the 2014 ASCE Thomas Middlebrooks Award.",
-    photo: "assets/speakers/2027-01-13-ece-bayat.jpg",
-    poster: "afisler/2027-01-13-ece-bayat.jpeg",
+    photo: "2027-01-13-ece-bayat.jpg",
+    poster: "2027-01-13-ece-bayat.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2027-01-13-ece-bayat.pdf",
+    pdfUrl: "2027-01-13-ece-bayat.pdf",
     videoUrl: ""
   },
   {
@@ -215,10 +215,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Covers experimental and numerical progressive collapse studies of glulam post-and-beam timber structures across three hierarchical levels: connections, planar frames, and spatial frames integrated with CLT floors. Proposed connection enhancements increased load-carrying capacity by 32% to 159% and promoted compressive arch, catenary, and membrane actions.",
     bioTr: "Tongji Üniversitesi Yapı Mühendisliği Profesörü, İnşaat Mühendisliği Fakültesi Dekan Yardımcısı ve Eğitim Bakanlığı Mühendislik Yapıları Performans Evrimi ve Kontrolü Anahtar Laboratuvarı Müdür Yardımcısı.",
     bioEn: "Full Professor of Structural Engineering, Vice Dean of the College of Civil Engineering, and Vice Manager of the Key Laboratory of Performance Evolution and Control of Engineering Structures (Ministry of Education) at Tongji University.",
-    photo: "assets/speakers/2027-01-20-xiaobin-song.jpg",
-    poster: "afisler/2027-01-20-xiaobin-song.jpeg",
+    photo: "2027-01-20-xiaobin-song.jpg",
+    poster: "2027-01-20-xiaobin-song.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2027-01-20-xiaobin-song.pdf",
+    pdfUrl: "2027-01-20-xiaobin-song.pdf",
     videoUrl: ""
   },
   {
@@ -240,10 +240,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Presents landmark 3D shake-table test outcomes of a full-scale 7-storey Cross-Laminated Timber (CLT) building at Japan's E-Defense facility under the Italy–Japan SOFIE project and implications for Eurocode 8.",
     bioTr: "İTÜ'de ders veren uluslararası ahşap yapılar duayeni; eski IVALSA-CNR Direktörü, Eurocode 5 ve Eurocode 8 komite üyesi.",
     bioEn: "Distinguished timber engineering scholar teaching at ITU; former Director of IVALSA-CNR and member of Eurocode 5 & Eurocode 8 committees.",
-    photo: "assets/speakers/2027-01-27-ario-ceccotti.jpg",
-    poster: "afisler/2027-01-27-ario-ceccotti.jpeg",
+    photo: "2027-01-27-ario-ceccotti.jpg",
+    poster: "2027-01-27-ario-ceccotti.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2027-01-27-ario-ceccotti.pdf",
+    pdfUrl: "2027-01-27-ario-ceccotti.pdf",
     videoUrl: ""
   },
   {
@@ -265,10 +265,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Introduces state-of-the-art socket connections in Accelerated Bridge Construction (ABC), summarizing key design parameters (socket depth, shear keys, filler materials, gap width) and presenting quasi-static and shake-table experimental results from a high-seismicity ABC bridge project in China.",
     bioTr: "Tongji Üniversitesi İnşaat Mühendisliği Fakültesi Profesörü ve Uluslararası Deprem Mühendisliği Ortak Araştırma Laboratuvarı (ILEE) Müdür Yardımcısı; 50'den fazla makale, Ulusal Bilim ve Teknoloji İlerleme Ödülü Birinciliği sahibi.",
     bioEn: "Full Professor in the College of Civil Engineering at Tongji University and Vice Director of the International Joint Research Laboratory of Earthquake Engineering (ILEE); author of 50+ papers and recipient of the First Prize of the National Science and Technology Progress Award.",
-    photo: "assets/speakers/2027-02-03-yan-xu.jpg",
-    poster: "afisler/2027-02-03-yan-xu.jpeg",
+    photo: "2027-02-03-yan-xu.jpg",
+    poster: "2027-02-03-yan-xu.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2027-02-03-yan-xu.pdf",
+    pdfUrl: "2027-02-03-yan-xu.pdf",
     videoUrl: ""
   },
   {
@@ -290,10 +290,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Details the experimental campaign at ITU—from material and wall-panel tests to full-scale building seismic tests—and how findings shaped reinforced AAC panel design provisions in the Turkish Building Earthquake Code (TBEC).",
     bioTr: "İTÜ İnşaat Mühendisliği Betonarme Çalışma Grubu Öğretim Üyesi; TBDY ve Güçlendirme Yönetmeliği komisyon üyesi.",
     bioEn: "Assistant Professor in Reinforced Concrete Structures at ITU; committee member for the Turkish Building Earthquake Code (TBEC).",
-    photo: "assets/speakers/2027-02-10-cem-demir.jpg",
-    poster: "afisler/2027-02-10-cem-demir.jpeg",
+    photo: "2027-02-10-cem-demir.jpg",
+    poster: "2027-02-10-cem-demir.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2027-02-10-cem-demir.pdf",
+    pdfUrl: "2027-02-10-cem-demir.pdf",
     videoUrl: ""
   },
   {
@@ -316,7 +316,7 @@ window.SEMINARS_2026_2027 = [
     bioTr: "Tongji Üniversitesi ILEE öğretim üyesi; yeraltı yapıları, tünel kaplama güvenliği ve altyapı dayanıklılığı uzmanı.",
     bioEn: "Professor at ILEE, Tongji University; expert in underground infrastructure, shield tunnel safety, and resilience engineering.",
     photo: "",
-    poster: "afisler/2027-02-17-dongming-zhang.jpeg",
+    poster: "2027-02-17-dongming-zhang.jpeg",
     isFeaturedPoster: true,
     pdfUrl: "",
     videoUrl: ""
@@ -340,10 +340,10 @@ window.SEMINARS_2026_2027 = [
     abstractEn: "Evaluates strategic pathways, electrification, intelligent transport systems, and multimodal policy challenges for decarbonizing Türkiye's transport sector toward the 2053 Net-Zero target.",
     bioTr: "İTÜ İnşaat Mühendisliği Ulaştırma Birimi Öğretim Üyesi; Türkiye Lojistik Master Planı ve sürdürülebilir akıllı ulaşım uzmanı.",
     bioEn: "Professor in Transportation Engineering at ITU; specialist in national logistics master planning and sustainable intelligent mobility.",
-    photo: "assets/speakers/2027-02-24-halit-ozen.jpg",
-    poster: "afisler/2027-02-24-halit-ozen.jpeg",
+    photo: "2027-02-24-halit-ozen.jpg",
+    poster: "2027-02-24-halit-ozen.jpeg",
     isFeaturedPoster: true,
-    pdfUrl: "ozgecmisler/2027-02-24-halit-ozen.pdf",
+    pdfUrl: "2027-02-24-halit-ozen.pdf",
     videoUrl: ""
   }
 ];
@@ -443,5 +443,6 @@ window.SEMINARS_2025_2026 = [
     videoUrl: ""
   }
 ];
+
 
 
