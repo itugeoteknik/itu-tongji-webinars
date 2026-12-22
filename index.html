@@ -1,0 +1,3083 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İTÜ – Tongji Üniversitesi Ortak Web Seminerleri | 2026/2027</title>
+
+    <meta name="description" content="İstanbul Teknik Üniversitesi (İTÜ) ve Tongji Üniversitesi (TU) İnşaat Mühendisliği Bölümleri Ortak Akademik Web Seminerleri 2026/2027 programı, konuşmacı afişleri ve geçmiş seminer kayıtları.">
+    <meta name="keywords" content="İTÜ, Tongji University, İnşaat Mühendisliği, Civil Engineering, Web Seminerleri, Joint Webinars, 2026, 2027">
+    <meta name="author" content="İTÜ İnşaat Mühendisliği Bölümü">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="İTÜ – Tongji Üniversitesi Ortak Web Seminerleri (2026/2027)">
+    <meta property="og:description" content="İTÜ ve Tongji Üniversitesi İnşaat Mühendisliği Bölümleri ortak çevrimiçi akademik seminer serisi.">
+    <meta property="og:image" content="afisler/2026-12-30-tian-hua-deng.jpeg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-tertiary: #1a1a25;
+            --gold: #c9a962;
+            --gold-light: #e4c987;
+            --gold-dark: #9a7b3e;
+            --blue: #1e3a5f;
+            --blue-light: #2d5a8a;
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0b0;
+            --text-muted: #6e6e80;
+            --line: rgba(255, 255, 255, 0.07);
+            --gold-a05: rgba(201, 169, 98, 0.05);
+            --gold-a10: rgba(201, 169, 98, 0.10);
+            --gold-a15: rgba(201, 169, 98, 0.15);
+            --gold-a20: rgba(201, 169, 98, 0.22);
+            --gold-a30: rgba(201, 169, 98, 0.34);
+            --green: #5fd38d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 84px;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        a { color: inherit; }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 3px;
+        }
+
+        /* ── Preloader ── */
+        .preloader {
+            position: fixed;
+            inset: 0;
+            background: var(--bg-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            transition: opacity 0.7s ease, visibility 0.7s ease;
+        }
+
+        .preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .preloader-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+            letter-spacing: 0.08em;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.45; transform: scale(0.98); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+
+        /* ── Custom Cursor ── */
+        .cursor, .cursor-follower { display: none; }
+
+        @media (pointer: fine) {
+            .cursor {
+                display: block;
+                width: 20px;
+                height: 20px;
+                border: 1.5px solid var(--gold);
+                border-radius: 50%;
+                position: fixed;
+                pointer-events: none;
+                z-index: 9999;
+                transform: translate(-50%, -50%);
+                mix-blend-mode: difference;
+            }
+            .cursor-follower {
+                display: block;
+                width: 7px;
+                height: 7px;
+                background: var(--gold);
+                border-radius: 50%;
+                position: fixed;
+                pointer-events: none;
+                z-index: 9999;
+                transform: translate(-50%, -50%);
+                transition: left 0.1s ease, top 0.1s ease;
+            }
+        }
+
+        /* ── Navigation ── */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 1.25rem 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: transparent;
+            transition: all 0.35s ease;
+            gap: 1.2rem;
+        }
+
+        nav.scrolled {
+            background: rgba(10, 10, 15, 0.94);
+            backdrop-filter: blur(20px);
+            padding: 0.85rem 4%;
+            border-bottom: 1px solid var(--gold-a15);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .nav-logos {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            background: rgba(255, 255, 255, 0.96);
+            padding: 0.32rem 0.65rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+        }
+
+        .nav-logos img {
+            height: 30px;
+            width: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        .nav-logos .logo-sep {
+            width: 1px;
+            height: 20px;
+            background: rgba(10, 10, 15, 0.2);
+        }
+
+        .nav-brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .nav-brand-text strong {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+
+        .nav-brand-text span {
+            font-size: 0.68rem;
+            color: #c8c8d8;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+            position: relative;
+            white-space: nowrap;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover { color: var(--gold); }
+        .nav-links a:hover::after { width: 100%; }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            border: 1px solid var(--gold-a20);
+            border-radius: 50px;
+            padding: 3px;
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .lang-btn {
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            padding: 0.32rem 0.65rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+        }
+
+        .lang-btn.active {
+            background: var(--gold);
+            color: var(--bg-primary);
+        }
+
+        .nav-cta {
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            padding: 0.6rem 1.15rem;
+            font-size: 0.74rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        .nav-cta:hover {
+            background: var(--gold);
+            color: var(--bg-primary);
+        }
+
+        .hamburger, .mobile-menu { display: none; }
+
+        /* ── Hero ── */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: -3;
+        }
+
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg,
+                rgba(10, 10, 15, 0.96) 0%,
+                rgba(18, 22, 36, 0.90) 50%,
+                rgba(10, 10, 15, 0.98) 100%);
+            z-index: 1;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.32;
+            filter: grayscale(35%);
+        }
+
+        .hero-pattern {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            opacity: 0.035;
+            background-image:
+                linear-gradient(var(--gold) 1px, transparent 1px),
+                linear-gradient(90deg, var(--gold) 1px, transparent 1px);
+            background-size: 96px 96px;
+        }
+
+        .hero-glow {
+            position: absolute;
+            width: 620px;
+            height: 620px;
+            border-radius: 50%;
+            filter: blur(150px);
+            opacity: 0.15;
+            z-index: -2;
+        }
+
+        .hero-glow-1 { top: -200px; right: -100px; background: var(--gold); }
+        .hero-glow-2 { bottom: -280px; left: -180px; background: var(--blue-light); }
+
+        .hero-numeral {
+            position: absolute;
+            right: -1vw;
+            bottom: -5vw;
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: clamp(11rem, 24vw, 26rem);
+            line-height: 1;
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(201, 169, 98, 0.08);
+            z-index: -1;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .hero-content {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 118px 4% 4rem;
+            display: grid;
+            grid-template-columns: 1.08fr 0.92fr;
+            gap: 3.2rem;
+            align-items: center;
+        }
+
+        .hero-text { animation: fadeInUp 0.9s ease 0.2s both; }
+        .hero-visual { animation: fadeInUp 0.9s ease 0.45s both; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(32px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: var(--gold-a10);
+            border: 1px solid var(--gold-a20);
+            padding: 0.5rem 1.1rem;
+            border-radius: 50px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: var(--gold);
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            margin-bottom: 1.7rem;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--green);
+            box-shadow: 0 0 0 0 rgba(95, 211, 141, 0.6);
+            animation: ping 1.8s ease-out infinite;
+            flex-shrink: 0;
+        }
+
+        @keyframes ping {
+            0% { box-shadow: 0 0 0 0 rgba(95, 211, 141, 0.6); }
+            80%, 100% { box-shadow: 0 0 0 10px rgba(95, 211, 141, 0); }
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.7rem, 5.2vw, 4.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 1.4rem;
+        }
+
+        .hero-title .year {
+            display: block;
+            font-size: 0.34em;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 400;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .hero-title .year b {
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .hero-title .name {
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.05rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.2rem;
+            line-height: 1.8;
+            max-width: 570px;
+        }
+
+        .hero-subtitle strong { color: var(--text-primary); }
+
+        .hero-meta {
+            display: flex;
+            gap: 1.35rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-meta-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.7rem;
+        }
+
+        .hero-meta-item > i {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gold-a10);
+            border: 1px solid var(--gold-a15);
+            border-radius: 10px;
+            color: var(--gold);
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+
+        .hero-meta-item span { font-size: 0.78rem; color: var(--text-muted); display: block; }
+        .hero-meta-item strong { display: block; color: var(--text-primary); font-size: 0.92rem; font-weight: 600; }
+        .hero-meta-item small { display: block; font-size: 0.74rem; color: var(--text-secondary); }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            color: var(--bg-primary);
+            padding: 1rem 1.9rem;
+            font-size: 0.84rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.35s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            box-shadow: 0 10px 35px rgba(201, 169, 98, 0.28);
+            font-family: inherit;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 45px rgba(201, 169, 98, 0.42);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            padding: 1rem 1.9rem;
+            font-size: 0.84rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.35s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            font-family: inherit;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        /* ── Hero Card ── */
+        .hero-card {
+            background: linear-gradient(145deg, rgba(26, 26, 37, 0.88), rgba(18, 18, 26, 0.94));
+            border: 1px solid rgba(201, 169, 98, 0.18);
+            border-radius: 20px;
+            padding: 2.1rem;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+        }
+
+        .hero-card-badge {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            width: 58px;
+            height: 58px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            font-weight: 800;
+            color: var(--bg-primary);
+            line-height: 1;
+        }
+
+        .hero-card-badge small {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.48rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            margin-top: 2px;
+        }
+
+        .card-label {
+            font-size: 0.7rem;
+            color: var(--gold);
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .card-label::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+            animation: blink 1.5s ease-in-out infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        .countdown {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .countdown-item { text-align: center; min-width: 58px; }
+
+        .countdown-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.55rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1;
+            margin-bottom: 0.3rem;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .countdown-unit {
+            font-size: 0.62rem;
+            color: var(--text-muted);
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+
+        .countdown-sep {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            color: var(--gold);
+            opacity: 0.45;
+            line-height: 1.2;
+        }
+
+        .next-spotlight {
+            display: grid;
+            grid-template-columns: 76px 1fr;
+            gap: 1rem;
+            background: rgba(201, 169, 98, 0.08);
+            border: 1px solid var(--gold-a15);
+            border-radius: 14px;
+            padding: 1rem;
+            margin-bottom: 1.35rem;
+            align-items: center;
+        }
+
+        .next-spotlight-thumb {
+            width: 76px;
+            height: 100px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 1px solid var(--gold-a30);
+            cursor: pointer;
+            transition: transform 0.25s ease;
+        }
+
+        .next-spotlight-thumb:hover { transform: scale(1.04); }
+
+        .next-spotlight-date {
+            font-size: 0.72rem;
+            color: var(--gold-light);
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 0.2rem;
+        }
+
+        .next-spotlight-speaker {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.25;
+        }
+
+        .next-spotlight-title {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin: 0.25rem 0 0.55rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .next-spotlight-actions {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-mini {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--gold);
+            color: var(--bg-primary);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 0.42rem 0.78rem;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+            font-family: inherit;
+        }
+
+        .btn-mini:hover { transform: translateY(-1px); }
+
+        .btn-mini.ghost {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--gold-light);
+            border: 1px solid var(--gold-a20);
+        }
+
+        .mini-list-title {
+            font-size: 0.68rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            margin-bottom: 0.55rem;
+        }
+
+        .mini-schedule {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1.25rem;
+        }
+
+        .mini-schedule li {
+            display: grid;
+            grid-template-columns: 52px 1fr auto;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.55rem 0.4rem;
+            border-bottom: 1px dashed var(--line);
+            font-size: 0.82rem;
+            cursor: pointer;
+            border-radius: 6px;
+            transition: background 0.2s ease;
+        }
+
+        .mini-schedule li:hover { background: rgba(255, 255, 255, 0.03); }
+        .mini-schedule li:last-child { border-bottom: none; }
+
+        .ms-date {
+            font-weight: 700;
+            color: var(--gold);
+            font-size: 0.76rem;
+            white-space: nowrap;
+        }
+
+        .ms-info {
+            min-width: 0;
+        }
+
+        .ms-speaker {
+            color: var(--text-primary);
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .ms-topic {
+            color: var(--text-muted);
+            font-size: 0.74rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .ms-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--gold-a30);
+        }
+
+        .mini-schedule li.is-next .ms-dot {
+            background: var(--green);
+            box-shadow: 0 0 8px rgba(95, 211, 141, 0.7);
+        }
+
+        .hero-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-top: 1.1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .footer-seals {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            background: rgba(255, 255, 255, 0.96);
+            padding: 0.35rem 0.7rem;
+            border-radius: 8px;
+        }
+
+        .footer-seals img {
+            height: 26px;
+            width: auto;
+            display: block;
+        }
+
+        .hero-card-zoom {
+            font-size: 0.76rem;
+            color: var(--text-secondary);
+        }
+
+        .hero-card-zoom strong { color: var(--gold-light); }
+
+        /* ── Archive Strip ── */
+        .archive-strip {
+            background: linear-gradient(90deg, rgba(201, 169, 98, 0.08), rgba(30, 58, 95, 0.14), rgba(201, 169, 98, 0.08));
+            border-top: 1px solid var(--gold-a15);
+            border-bottom: 1px solid var(--gold-a15);
+            padding: 1.25rem 4%;
+        }
+
+        .archive-strip-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .archive-strip-text {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .archive-strip-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: var(--gold-a15);
+            border: 1px solid var(--gold-a30);
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.05rem;
+            flex-shrink: 0;
+        }
+
+        .archive-strip-text strong {
+            display: block;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+        }
+
+        .archive-strip-text span {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+        }
+
+        .archive-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 0.65rem 1.25rem;
+            border: 1px solid var(--gold-a30);
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .archive-link:hover {
+            background: var(--gold);
+            color: var(--bg-primary);
+        }
+
+        /* ── Sections ── */
+        .section {
+            padding: 6.5rem 4%;
+            position: relative;
+        }
+
+        .section.alt {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 3.8rem;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 0.9rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 3.8vw, 3rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .section-title em {
+            font-style: italic;
+            color: var(--gold);
+        }
+
+        .section-lead {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+
+        /* ── About & Zoom ── */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-brand-card {
+            background: linear-gradient(145deg, var(--bg-tertiary), var(--bg-secondary));
+            border: 1px solid var(--gold-a20);
+            border-radius: 22px;
+            padding: 2.2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-brand-card::after {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border: 1px solid rgba(201, 169, 98, 0.12);
+            border-radius: 14px;
+            pointer-events: none;
+        }
+
+        .partner-logos-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.6rem;
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 1.5rem;
+            margin-bottom: 1.6rem;
+        }
+
+        .partner-logos-box img {
+            height: 60px;
+            max-width: 44%;
+            object-fit: contain;
+        }
+
+        .partner-x {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: var(--gold-dark);
+            font-weight: 700;
+        }
+
+        .zoom-access-box {
+            background: rgba(10, 10, 15, 0.55);
+            border: 1px solid var(--gold-a20);
+            border-radius: 14px;
+            padding: 1.3rem;
+            display: grid;
+            grid-template-columns: 1fr 104px;
+            gap: 1.1rem;
+            align-items: center;
+        }
+
+        .zoom-access-box h4 {
+            font-size: 0.74rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            margin-bottom: 0.55rem;
+        }
+
+        .zoom-cred {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.3rem;
+        }
+
+        .zoom-cred strong {
+            color: var(--text-primary);
+            font-family: monospace;
+            font-size: 0.96rem;
+            letter-spacing: 0.04em;
+        }
+
+        .zoom-qr-wrap {
+            background: #fff;
+            padding: 6px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .zoom-qr-wrap img {
+            width: 90px;
+            height: 90px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .zoom-qr-wrap span {
+            display: block;
+            font-size: 0.62rem;
+            font-weight: 700;
+            color: #0b2447;
+            margin-top: 3px;
+            letter-spacing: 0.06em;
+        }
+
+        .zoom-btns {
+            display: flex;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+            margin-top: 0.9rem;
+        }
+
+        .about-content p {
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            font-size: 0.98rem;
+            line-height: 1.85;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.4rem;
+            margin: 2rem 0;
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .stat-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3rem;
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1.1;
+        }
+
+        .stat-label {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .about-downloads {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.85rem;
+            padding: 0.85rem 1.25rem;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--gold-a20);
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-download:hover {
+            border-color: var(--gold);
+            transform: translateY(-2px);
+            background: rgba(201, 169, 98, 0.09);
+        }
+
+        .btn-download > i {
+            color: var(--gold);
+            font-size: 1.15rem;
+        }
+
+        .btn-download span small {
+            display: block;
+            font-size: 0.68rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .btn-download span strong {
+            font-size: 0.88rem;
+            color: var(--text-primary);
+        }
+
+        /* ── Program Filter & Cards ── */
+        .filter-bar {
+            display: flex;
+            justify-content: center;
+            gap: 0.65rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+        }
+
+        .filter-btn {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--line);
+            color: var(--text-secondary);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--gold-a30);
+            color: var(--gold-light);
+        }
+
+        .filter-btn.active {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--bg-primary);
+        }
+
+        .program-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.15rem;
+        }
+
+        .seminar-card {
+            background: linear-gradient(145deg, rgba(26, 26, 37, 0.82), rgba(18, 18, 26, 0.92));
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 1.45rem 1.7rem;
+            display: grid;
+            grid-template-columns: 96px 1fr auto;
+            gap: 1.5rem;
+            align-items: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .seminar-card:hover {
+            border-color: var(--gold-a30);
+            transform: translateY(-2px);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+        }
+
+        .seminar-card.is-next {
+            border-color: var(--gold);
+            background: linear-gradient(145deg, rgba(201, 169, 98, 0.11), rgba(18, 18, 26, 0.96));
+        }
+
+        .seminar-card.is-next::before {
+            content: '';
+            position: absolute;
+            left: 0; top: 0; bottom: 0;
+            width: 4px;
+            background: var(--gold);
+        }
+
+        .seminar-card.is-past {
+            opacity: 0.88;
+        }
+
+        .sem-date-box {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gold-a15);
+            border-radius: 12px;
+            padding: 0.85rem 0.5rem;
+        }
+
+        .seminar-card.is-next .sem-date-box {
+            background: var(--gold);
+            color: var(--bg-primary);
+            border-color: var(--gold);
+        }
+
+        .sem-day {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.95rem;
+            font-weight: 700;
+            line-height: 1;
+            display: block;
+        }
+
+        .sem-month {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            display: block;
+            margin-top: 0.25rem;
+        }
+
+        .sem-year {
+            font-size: 0.68rem;
+            opacity: 0.7;
+            display: block;
+        }
+
+        .sem-badges {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 0.5rem;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 0.24rem 0.65rem;
+            border-radius: 50px;
+        }
+
+        .pill-next { background: rgba(95, 211, 141, 0.15); color: var(--green); border: 1px solid rgba(95, 211, 141, 0.35); }
+        .pill-upcoming { background: var(--gold-a10); color: var(--gold-light); border: 1px solid var(--gold-a20); }
+        .pill-past { background: rgba(255, 255, 255, 0.06); color: var(--text-secondary); border: 1px solid var(--line); }
+        .pill-itu { background: rgba(30, 58, 95, 0.45); color: #9ec5fe; border: 1px solid rgba(158, 197, 254, 0.25); }
+        .pill-tu { background: rgba(154, 123, 62, 0.22); color: var(--gold-light); border: 1px solid var(--gold-a30); }
+
+        .sem-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.22rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.35;
+            margin-bottom: 0.35rem;
+        }
+
+        .sem-title-sub {
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.65rem;
+        }
+
+        .sem-speaker-row {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            flex-wrap: wrap;
+            font-size: 0.86rem;
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+
+        .sem-speaker-row span.aff {
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .sem-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            min-width: 175px;
+        }
+
+        .card-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            padding: 0.58rem 0.95rem;
+            border-radius: 8px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            border: 1px solid var(--gold-a20);
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--text-primary);
+            transition: all 0.25s ease;
+            font-family: inherit;
+            white-space: nowrap;
+        }
+
+        .card-btn:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+            background: var(--gold-a10);
+        }
+
+        .card-btn.primary {
+            background: var(--gold);
+            color: var(--bg-primary);
+            border-color: var(--gold);
+            font-weight: 700;
+        }
+
+        .card-btn.primary:hover {
+            background: var(--gold-light);
+            color: var(--bg-primary);
+        }
+
+        .card-btn.video-soon {
+            border-style: dashed;
+            border-color: rgba(255, 255, 255, 0.14);
+            color: var(--text-muted);
+            cursor: default;
+        }
+
+        .card-btn.video-soon:hover {
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--text-muted);
+            border-color: rgba(255, 255, 255, 0.14);
+        }
+
+        /* ── Posters Gallery ── */
+        .posters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .poster-card {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.35s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .poster-card.featured {
+            border-color: var(--gold-a30);
+            box-shadow: 0 12px 32px rgba(201, 169, 98, 0.12);
+        }
+
+        .poster-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+        }
+
+        .poster-img-wrap {
+            position: relative;
+            aspect-ratio: 4 / 5;
+            overflow: hidden;
+            background: #0d1629;
+            cursor: pointer;
+        }
+
+        .poster-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .poster-card:hover .poster-img-wrap img {
+            transform: scale(1.03);
+        }
+
+        .poster-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(10, 10, 15, 0.55);
+            opacity: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.3s ease;
+        }
+
+        .poster-img-wrap:hover .poster-overlay { opacity: 1; }
+
+        .poster-overlay span {
+            background: var(--gold);
+            color: var(--bg-primary);
+            padding: 0.55rem 1.1rem;
+            border-radius: 50px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .poster-featured-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(10, 10, 15, 0.84);
+            border: 1px solid var(--gold);
+            color: var(--gold-light);
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.28rem 0.65rem;
+            border-radius: 50px;
+            backdrop-filter: blur(8px);
+        }
+
+        .poster-meta {
+            padding: 1.15rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            flex: 1;
+        }
+
+        .poster-meta-date {
+            font-size: 0.72rem;
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .poster-meta h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.08rem;
+            color: var(--text-primary);
+        }
+
+        .poster-meta p {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .poster-meta-actions {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: auto;
+            padding-top: 0.85rem;
+        }
+
+        .poster-meta-actions .card-btn { flex: 1; padding: 0.5rem 0.7rem; font-size: 0.74rem; }
+
+        .gallery-toggle-wrap {
+            text-align: center;
+            margin-top: 2.2rem;
+        }
+
+        /* ── Recordings & Archive ── */
+        .recordings-banner {
+            background: linear-gradient(135deg, rgba(201, 169, 98, 0.10), rgba(30, 58, 95, 0.18));
+            border: 1px solid var(--gold-a20);
+            border-radius: 16px;
+            padding: 1.6rem 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1.3rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .recordings-banner i {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--gold-a15);
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            flex-shrink: 0;
+        }
+
+        .recordings-banner h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            color: var(--gold-light);
+            margin-bottom: 0.25rem;
+        }
+
+        .recordings-banner p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .archive-grid {
+            display: grid;
+            grid-template-columns: 1.45fr 0.75fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .series-card {
+            background: linear-gradient(145deg, rgba(26, 26, 37, 0.85), rgba(18, 18, 26, 0.94));
+            border: 1px solid var(--gold-a15);
+            border-radius: 20px;
+            padding: 2rem;
+        }
+
+        .series-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            padding-bottom: 1.4rem;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 1.2rem;
+        }
+
+        .series-title {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .series-badge {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--gold);
+            color: var(--bg-primary);
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .series-title h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            color: var(--text-primary);
+        }
+
+        .series-title span {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+        }
+
+        .series-done {
+            background: rgba(95, 211, 141, 0.12);
+            color: var(--green);
+            border: 1px solid rgba(95, 211, 141, 0.3);
+            padding: 0.35rem 0.85rem;
+            border-radius: 50px;
+            font-size: 0.74rem;
+            font-weight: 700;
+        }
+
+        .talks {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .talks li {
+            display: grid;
+            grid-template-columns: 62px 1fr auto;
+            gap: 1rem;
+            align-items: center;
+            padding: 0.95rem 0.5rem;
+            border-bottom: 1px dashed var(--line);
+        }
+
+        .talks li:last-child { border-bottom: none; }
+
+        .talk-date {
+            font-weight: 700;
+            color: var(--gold);
+            font-size: 0.84rem;
+            line-height: 1.2;
+        }
+
+        .talk-date small {
+            display: block;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.72rem;
+        }
+
+        .talk-title {
+            font-size: 0.92rem;
+            color: var(--text-primary);
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .talk-speakers {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+            margin-top: 0.2rem;
+        }
+
+        .video-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 0.38rem 0.75rem;
+            border-radius: 50px;
+            border: 1px dashed rgba(255, 255, 255, 0.16);
+            color: var(--text-muted);
+            white-space: nowrap;
+            text-decoration: none;
+        }
+
+        .video-chip.ready {
+            border-style: solid;
+            border-color: var(--gold);
+            background: var(--gold-a15);
+            color: var(--gold-light);
+            cursor: pointer;
+        }
+
+        .video-chip.ready:hover {
+            background: var(--gold);
+            color: var(--bg-primary);
+        }
+
+        .archive-side {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .side-card {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 1.6rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        .side-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .side-icon {
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 0.85rem;
+            display: block;
+        }
+
+        .side-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: var(--text-primary);
+            margin-bottom: 0.45rem;
+        }
+
+        .side-card p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.9rem;
+        }
+
+        .side-go {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        /* ── Footer ── */
+        footer {
+            background: var(--bg-primary);
+            border-top: 1px solid var(--gold-a15);
+            padding: 4.5rem 4% 2.2rem;
+        }
+
+        .footer-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand { max-width: 360px; }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo span {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: var(--gold);
+        }
+
+        .footer-brand p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            line-height: 1.8;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 3.5rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-column h4 {
+            font-size: 0.8rem;
+            color: var(--text-primary);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 1.2rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
+        .footer-column a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: color 0.25s ease;
+        }
+
+        .footer-column a:hover { color: var(--gold); }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 1.8rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-bottom p { color: var(--text-muted); font-size: 0.84rem; }
+
+        /* ── Modals (Poster Lightbox, Detail, Video) ── */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 5, 10, 0.88);
+            backdrop-filter: blur(12px);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .modal-backdrop.open { display: flex; }
+
+        .modal-box {
+            background: var(--bg-secondary);
+            border: 1px solid var(--gold-a30);
+            border-radius: 20px;
+            max-width: 860px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            padding: 2rem;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+        }
+
+        .modal-box.lightbox {
+            max-width: 720px;
+            padding: 1.2rem;
+            text-align: center;
+        }
+
+        .modal-box.lightbox img {
+            max-width: 100%;
+            max-height: 75vh;
+            border-radius: 12px;
+            display: block;
+            margin: 0 auto 1rem;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 1px solid var(--gold-a30);
+            background: rgba(10, 10, 15, 0.85);
+            color: var(--gold-light);
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 5;
+        }
+
+        .modal-close:hover { background: var(--gold); color: var(--bg-primary); }
+
+        .detail-modal-grid {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 1.8rem;
+            align-items: start;
+        }
+
+        .detail-modal-poster {
+            width: 100%;
+            border-radius: 12px;
+            border: 1px solid var(--gold-a20);
+            cursor: pointer;
+        }
+
+        .detail-modal-body h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin: 0.4rem 0 0.5rem;
+            line-height: 1.3;
+        }
+
+        .detail-modal-body h4 {
+            font-size: 0.74rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            margin: 1.1rem 0 0.35rem;
+        }
+
+        .detail-modal-body p {
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+            line-height: 1.75;
+        }
+
+        .video-frame-wrap {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #000;
+            margin-top: 1rem;
+        }
+
+        .video-frame-wrap iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            border: 0;
+        }
+
+        /* ── Scroll Reveal ── */
+        .reveal {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.75s ease, transform 0.75s ease;
+        }
+
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* ── Toast ── */
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: var(--gold);
+            color: var(--bg-primary);
+            font-weight: 700;
+            font-size: 0.84rem;
+            padding: 0.75rem 1.3rem;
+            border-radius: 10px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            transform: translateY(16px);
+            pointer-events: none;
+            transition: all 0.3s ease;
+            z-index: 3000;
+        }
+
+        .toast.show { opacity: 1; transform: translateY(0); }
+
+        /* ── Responsive ── */
+        @media (max-width: 1120px) {
+            .nav-links, .nav-cta { display: none; }
+            .hamburger {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+                background: none;
+                border: none;
+                cursor: pointer;
+                padding: 4px;
+                z-index: 1100;
+            }
+            .hamburger span {
+                width: 24px;
+                height: 2px;
+                background: var(--text-primary);
+                border-radius: 2px;
+                transition: all 0.3s ease;
+            }
+            .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+            .hamburger.open span:nth-child(2) { opacity: 0; }
+            .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+            .mobile-menu {
+                position: fixed;
+                inset: 0;
+                background: rgba(10, 10, 15, 0.97);
+                backdrop-filter: blur(18px);
+                z-index: 1050;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                pointer-events: none;
+                transition: opacity 0.3s ease;
+            }
+            .mobile-menu.open { opacity: 1; pointer-events: all; }
+            .mobile-menu ul {
+                list-style: none;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                gap: 1.7rem;
+            }
+            .mobile-menu a {
+                font-family: 'Playfair Display', serif;
+                font-size: 1.7rem;
+                text-decoration: none;
+            }
+            .mobile-menu a.gold { color: var(--gold); }
+        }
+
+        @media (max-width: 1024px) {
+            .hero-content, .about-grid, .archive-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .hero-content { text-align: center; padding-top: 108px; }
+            .hero-subtitle { margin: 0 auto 2rem; }
+            .hero-meta, .hero-buttons { justify-content: center; }
+            .hero-meta-item { text-align: left; }
+            .hero-card { max-width: 580px; margin: 0 auto; text-align: left; }
+        }
+
+        @media (max-width: 768px) {
+            .section { padding: 4.5rem 5%; }
+            .seminar-card {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+                padding: 1.3rem;
+            }
+            .sem-date-box {
+                display: inline-flex;
+                align-items: baseline;
+                gap: 0.45rem;
+                padding: 0.45rem 0.9rem;
+                width: fit-content;
+            }
+            .sem-day { font-size: 1.35rem; }
+            .sem-actions { flex-direction: row; flex-wrap: wrap; min-width: 0; }
+            .detail-modal-grid { grid-template-columns: 1fr; }
+            .zoom-access-box { grid-template-columns: 1fr; text-align: center; }
+            .zoom-btns { justify-content: center; }
+            .talks li { grid-template-columns: 1fr; gap: 0.5rem; }
+            .nav-brand-text { display: none; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo">İTÜ × TU</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-brand" aria-label="Ana sayfa">
+            <div class="nav-logos">
+                <img src="assets/itu-logo.png" alt="İTÜ">
+                <span class="logo-sep"></span>
+                <img src="assets/tongji-logo.png" alt="Tongji University">
+            </div>
+            <div class="nav-brand-text">
+                <strong>İTÜ – Tongji</strong>
+                <span data-i18n="navSub">Web Seminerleri</span>
+            </div>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#hero" data-i18n="navHome">Ana Sayfa</a></li>
+            <li><a href="#hakkinda" data-i18n="navAbout">Hakkında</a></li>
+            <li><a href="#program" data-i18n="navProgram">2026/2027 Programı</a></li>
+            <li><a href="#afisler" data-i18n="navPosters">Afişler</a></li>
+            <li><a href="#kayitlar" data-i18n="navRecordings">Kayıtlar &amp; Arşiv</a></li>
+            <li><a href="#iletisim" data-i18n="navContact">İletişim</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <div class="lang-switch" role="group" aria-label="Dil Seçimi">
+                <button class="lang-btn active" id="btnLangTr" type="button" onclick="setLang('tr')">TR</button>
+                <button class="lang-btn" id="btnLangEn" type="button" onclick="setLang('en')">EN</button>
+            </div>
+            <a href="#" id="navZoomBtn" target="_blank" rel="noopener" class="nav-cta">
+                <i class="fas fa-video"></i> <span data-i18n="navZoom">Zoom'a Katıl</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Menü" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#hero" data-i18n="navHome">Ana Sayfa</a></li>
+            <li><a href="#hakkinda" data-i18n="navAbout">Hakkında</a></li>
+            <li><a href="#program" data-i18n="navProgram">2026/2027 Programı</a></li>
+            <li><a href="#afisler" data-i18n="navPosters">Afişler</a></li>
+            <li><a href="#kayitlar" data-i18n="navRecordings">Kayıtlar &amp; Arşiv</a></li>
+            <li><a href="#iletisim" data-i18n="navContact">İletişim</a></li>
+            <li><a href="#" id="mobileZoomBtn" target="_blank" rel="noopener" class="gold" data-i18n="navZoom">Zoom'a Katıl →</a></li>
+        </ul>
+    </div>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=2000" alt="">
+        </div>
+        <div class="hero-pattern"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-numeral" aria-hidden="true">İTÜ×TU</div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span data-i18n="heroPill">2026–2027 Serisi Devam Ediyor · Her Çarşamba Çevrimiçi</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="year"><b data-i18n="heroYearBold">2026 / 2027</b> <span data-i18n="heroYearRest">Akademik Yılı</span></span>
+                    <span class="name">İTÜ – Tongji</span><br>
+                    <span data-i18n="heroTitleLine2">Ortak Web Seminerleri</span>
+                </h1>
+
+                <p class="hero-subtitle" data-i18n="heroSubtitle">
+                    <strong>İstanbul Teknik Üniversitesi</strong> ve <strong>Tongji Üniversitesi</strong> İnşaat Mühendisliği Bölümleri iş birliğiyle düzenlenen uluslararası çevrimiçi akademik seminer serisi; yapı, deprem, geoteknik, malzeme, hidrolik, ulaştırma ve yapım yönetimi alanlarındaki güncel araştırmaları buluşturuyor.
+                </p>
+
+                <div class="hero-meta">
+                    <div class="hero-meta-item">
+                        <i class="far fa-calendar-alt"></i>
+                        <div>
+                            <span data-i18n="metaDateLbl">Dönem</span>
+                            <strong data-i18n="metaDateVal">Kasım 2026 – Şubat 2027</strong>
+                            <small data-i18n="metaDateSub">12 Uluslararası Seminer</small>
+                        </div>
+                    </div>
+                    <div class="hero-meta-item">
+                        <i class="far fa-clock"></i>
+                        <div>
+                            <span data-i18n="metaTimeLbl">Gün &amp; Saat</span>
+                            <strong data-i18n="metaTimeVal">Çarşamba · 15:30</strong>
+                            <small data-i18n="metaTimeSub">İstanbul (GMT+3) · 20:30 Şanghay</small>
+                        </div>
+                    </div>
+                    <div class="hero-meta-item">
+                        <i class="fas fa-globe"></i>
+                        <div>
+                            <span data-i18n="metaPlaceLbl">Platform</span>
+                            <strong data-i18n="metaPlaceVal">Zoom (Çevrimiçi)</strong>
+                            <small>ID: 913 1619 3877 · Pass: 863923</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#" id="heroZoomBtn" target="_blank" rel="noopener" class="btn-primary">
+                        <i class="fas fa-video"></i>
+                        <span data-i18n="btnJoinZoom">Zoom ile Katıl</span>
+                    </a>
+                    <a href="#program" class="btn-secondary">
+                        <i class="fas fa-list-ul"></i>
+                        <span data-i18n="btnViewProgram">Seminer Programı</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="hero-card-badge">26/27<small data-i18n="badgeSeries">SERİ</small></div>
+
+                    <div class="card-label" id="countdownLabel" data-i18n="cdLabel">Sıradaki Seminere Kalan Süre</div>
+                    <div class="countdown" role="timer" aria-live="off">
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="cd-days">--</div>
+                            <div class="countdown-unit" data-i18n="cdDays">Gün</div>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="cd-hours">--</div>
+                            <div class="countdown-unit" data-i18n="cdHours">Saat</div>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="cd-mins">--</div>
+                            <div class="countdown-unit" data-i18n="cdMins">Dakika</div>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <div class="countdown-value" id="cd-secs">--</div>
+                            <div class="countdown-unit" data-i18n="cdSecs">Saniye</div>
+                        </div>
+                    </div>
+
+                    <div id="nextSpotlightWrap"></div>
+
+                    <div class="mini-list-title" data-i18n="miniListTitle">Yaklaşan Seminerler</div>
+                    <ul class="mini-schedule" id="heroMiniSchedule"></ul>
+
+                    <div class="hero-card-footer">
+                        <div class="hero-card-zoom">
+                            Zoom ID: <strong>913 1619 3877</strong><br>
+                            <span data-i18n="passLabel">Parola</span>: <strong>863923</strong>
+                        </div>
+                        <div class="footer-seals">
+                            <img src="assets/itu-logo.png" alt="İTÜ">
+                            <img src="assets/tongji-logo.png" alt="Tongji">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ ARŞİV & KAYITLAR ŞERİDİ ═══════════════ -->
+    <div class="archive-strip">
+        <div class="archive-strip-inner">
+            <div class="archive-strip-text">
+                <div class="archive-strip-icon"><i class="fas fa-film"></i></div>
+                <div>
+                    <strong data-i18n="stripTitle">Geçmiş Seminer Kayıtları &amp; 2025/2026 Serisi Arşivi</strong>
+                    <span data-i18n="stripSub">Önceki dönem (2025/2026) ve tamamlanan 2026/2027 seminerlerinin video kayıtları bu sitede arşivlenecektir.</span>
+                </div>
+            </div>
+            <a href="#kayitlar" class="archive-link">
+                <span data-i18n="stripBtn">Kayıtlar &amp; Arşive Git</span> <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- ═══════════════ HAKKINDA & ZOOM KATILIM ═══════════════ -->
+    <section class="section" id="hakkinda">
+        <div class="container about-grid">
+            <div class="about-brand-card reveal">
+                <div class="partner-logos-box">
+                    <img src="assets/itu-logo.png" alt="İstanbul Teknik Üniversitesi">
+                    <span class="partner-x">×</span>
+                    <img src="assets/tongji-logo.png" alt="Tongji University">
+                </div>
+
+                <div class="zoom-access-box">
+                    <div>
+                        <h4 data-i18n="zoomBoxTitle">Çevrimiçi Katılım Bilgileri (Zoom)</h4>
+                        <div class="zoom-cred"><span data-i18n="zoomIdLbl">Toplantı Kimliği</span>: <strong>913 1619 3877</strong></div>
+                        <div class="zoom-cred"><span data-i18n="passLabel">Parola</span>: <strong>863923</strong></div>
+                        <div class="zoom-cred"><span data-i18n="zoomTimeLbl">Saat</span>: <strong>15:30 TR / 20:30 CN</strong></div>
+                        <div class="zoom-btns">
+                            <a href="#" id="aboutZoomBtn" target="_blank" rel="noopener" class="btn-mini">
+                                <i class="fas fa-video"></i> <span data-i18n="navZoom">Zoom'a Katıl</span>
+                            </a>
+                            <button type="button" class="btn-mini ghost" onclick="copyZoomInfo()">
+                                <i class="far fa-copy"></i> <span data-i18n="copyInfo">Bilgileri Kopyala</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="zoom-qr-wrap">
+                        <img src="assets/zoom-qr.png" alt="Zoom QR">
+                        <span>ZOOM QR</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+                <span class="section-label" data-i18n="aboutLabel">Hakkında</span>
+                <h2 class="section-title" data-i18n="aboutTitle">
+                    İki Köklü Mühendislik Geleneği,<br><em>Ortak Akademik Vizyon</em>
+                </h2>
+                <p data-i18n="aboutP1">
+                    İstanbul Teknik Üniversitesi (İTÜ) İnşaat Mühendisliği Bölümü ile Çin'in inşaat mühendisliği alanında dünyaca tanınan öncü kurumu Tongji Üniversitesi (TU) arasında yürütülen Ortak Akademik Web Seminerleri, her hafta Çarşamba günü çevrimiçi olarak gerçekleştirilmektedir.
+                </p>
+                <p data-i18n="aboutP2">
+                    Seminer serisi; yapı ve deprem mühendisliği, ultra yüksek performanslı beton (UHPC), mühendislik ahşap yapıları, geoteknik, tünelcilik, su kaynakları, sürdürülebilir ulaştırma ve yapım yönetimi gibi alanlarda iki kurumun öğretim üyeleri ile uluslararası konuk araştırmacıları lisans, lisansüstü öğrenciler ve sektör profesyonelleriyle buluşturmaktadır.
+                </p>
+
+                <div class="about-stats">
+                    <div>
+                        <div class="stat-value">2</div>
+                        <div class="stat-label" data-i18n="statUniv">Köklü Üniversite</div>
+                    </div>
+                    <div>
+                        <div class="stat-value">18</div>
+                        <div class="stat-label" data-i18n="statSem">Toplam Seminer</div>
+                    </div>
+                    <div>
+                        <div class="stat-value">15:30</div>
+                        <div class="stat-label" data-i18n="statHour">Her Çarşamba (TR)</div>
+                    </div>
+                </div>
+
+                <div class="about-downloads">
+                    <a href="itu-tongji-2026-2027.ics" class="btn-download" download>
+                        <i class="far fa-calendar-plus"></i>
+                        <span>
+                            <small data-i18n="dlIcsSmall">Outlook / Google Takvim</small>
+                            <strong data-i18n="dlIcsTitle">Tüm Dönem Takvimini İndir (.ics)</strong>
+                        </span>
+                    </a>
+                    <a href="https://insmuh.itu.edu.tr/haberdetay/2026/11/12/itu-tu-ortak-web-seminerleri-2026-2027" target="_blank" rel="noopener" class="btn-download">
+                        <i class="fas fa-university"></i>
+                        <span>
+                            <small data-i18n="dlOfficialSmall">Resmi Duyuru Sayfası</small>
+                            <strong data-i18n="dlOfficialTitle">İTÜ İnşaat Mühendisliği</strong>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ 2026/2027 SEMİNER PROGRAMI ═══════════════ -->
+    <section class="section alt" id="program">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-label" data-i18n="progLabel">2026 / 2027 Akademik Yılı</span>
+                <h2 class="section-title" data-i18n="progTitle">Seminer <em>Programı</em></h2>
+                <p class="section-lead" data-i18n="progLead">
+                    Tüm seminerler Çarşamba günleri 15:30 (İstanbul) / 20:30 (Şanghay) saatlerinde Zoom üzerinden ücretsiz ve herkese açık olarak gerçekleştirilir.
+                </p>
+            </div>
+
+            <div class="filter-bar reveal" id="programFilters">
+                <button class="filter-btn active" data-filter="all" onclick="setProgramFilter('all', this)" data-i18n="fAll">Tümü (12)</button>
+                <button class="filter-btn" data-filter="upcoming" onclick="setProgramFilter('upcoming', this)" data-i18n="fUpcoming">Yaklaşanlar</button>
+                <button class="filter-btn" data-filter="past" onclick="setProgramFilter('past', this)" data-i18n="fPast">Tamamlananlar</button>
+                <button class="filter-btn" data-filter="ITU" onclick="setProgramFilter('ITU', this)">İTÜ</button>
+                <button class="filter-btn" data-filter="TU" onclick="setProgramFilter('TU', this)" data-i18n="fTu">Tongji / Uluslararası</button>
+            </div>
+
+            <div class="program-list" id="programList"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ KONUŞMACI AFİŞLERİ GALERİSİ ═══════════════ -->
+    <section class="section" id="afisler">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-label" data-i18n="postersLabel">Görsel Duyurular</span>
+                <h2 class="section-title" data-i18n="postersTitle">Konuşmacı <em>Afişleri</em></h2>
+                <p class="section-lead" data-i18n="postersLead">
+                    Seminer duyuru afişlerini yüksek çözünürlüklü olarak inceleyebilir ve paylaşmak üzere indirebilirsiniz.
+                </p>
+            </div>
+
+            <div class="posters-grid" id="postersGrid"></div>
+
+            <div class="gallery-toggle-wrap">
+                <button type="button" class="btn-secondary" id="toggleAllPostersBtn" onclick="toggleAllPosters()">
+                    <i class="fas fa-images"></i>
+                    <span id="toggleAllPostersLabel" data-i18n="showAllPosters">Tüm 2026/2027 Afişlerini Göster</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ GEÇMİŞ SEMİNER KAYITLARI & 2025/2026 ARŞİVİ ═══════════════ -->
+    <section class="section alt" id="kayitlar">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-label" data-i18n="recLabel">Video Arşivi &amp; Geçmiş Seriler</span>
+                <h2 class="section-title" data-i18n="recTitle">Seminer Kayıtları &amp; <em>Arşiv</em></h2>
+                <p class="section-lead" data-i18n="recLead">
+                    Tamamlanan 2026/2027 seminerleri ile 2025/2026 dönemine ait geçmiş seminerlerin listesi ve video kayıt alanı.
+                </p>
+            </div>
+
+            <div class="recordings-banner reveal">
+                <i class="fas fa-clapperboard"></i>
+                <div>
+                    <h3 data-i18n="recBannerTitle">Geçmiş Seminer Kayıtları Çok Yakında Burada</h3>
+                    <p data-i18n="recBannerText">
+                        Geçmiş seminerlerin video kayıtları düzenlenmektedir. Kayıt bağlantıları eklendiğinde her seminerin yanındaki <strong>"Kayıt Yakında"</strong> etiketi otomatik olarak tıklanabilir <strong>"Kaydı İzle"</strong> butonuna dönüşecektir.
+                    </p>
+                </div>
+            </div>
+
+            <div class="archive-grid">
+                <div class="series-card reveal">
+                    <div class="series-head">
+                        <div class="series-title">
+                            <div class="series-badge">25/26</div>
+                            <div>
+                                <h3 data-i18n="arch2526Title">2025 / 2026 İTÜ – Tongji Seminer Serisi</h3>
+                                <span data-i18n="arch2526Sub">3 Aralık 2025 – 29 Nisan 2026 · 6 Seminer</span>
+                            </div>
+                        </div>
+                        <span class="series-done"><i class="fas fa-check"></i> <span data-i18n="completedLbl">Tamamlandı</span></span>
+                    </div>
+
+                    <ul class="talks" id="archive2025List"></ul>
+                </div>
+
+                <div class="archive-side">
+                    <div class="series-card reveal" style="padding: 1.5rem;">
+                        <h4 style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--gold-light);margin-bottom:0.85rem;">
+                            <i class="fas fa-video" style="margin-right:0.45rem;"></i>
+                            <span data-i18n="rec2627Title">2026/2027 Tamamlanan Seminerler</span>
+                        </h4>
+                        <ul class="talks" id="completed2026List"></ul>
+                    </div>
+
+                    <a href="https://insmuh.itu.edu.tr/anasayfa/2025/12/09/itu-tu-ortak-web-seminerleri" target="_blank" rel="noopener" class="side-card reveal">
+                        <i class="fas fa-archive side-icon"></i>
+                        <h4 data-i18n="sideArchTitle">İTÜ 2025/2026 Duyuru Sayfası</h4>
+                        <p data-i18n="sideArchDesc">Geçen dönemin İTÜ İnşaat Mühendisliği web sitesindeki resmi duyuru arşivi.</p>
+                        <span class="side-go" data-i18n="sideArchGo">Sayfaya Git →</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer id="iletisim">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="nav-logos">
+                            <img src="assets/itu-logo.png" alt="İTÜ" style="height:26px;">
+                            <span class="logo-sep"></span>
+                            <img src="assets/tongji-logo.png" alt="Tongji" style="height:26px;">
+                        </div>
+                        <span>İTÜ – Tongji</span>
+                    </div>
+                    <p data-i18n="footerDesc">
+                        İstanbul Teknik Üniversitesi İnşaat Mühendisliği Bölümü ve Tongji Üniversitesi College of Civil Engineering ortak akademik web seminerleri platformu.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 data-i18n="fColLinks">Hızlı Bağlantılar</h4>
+                        <ul>
+                            <li><a href="#hakkinda" data-i18n="navAbout">Hakkında</a></li>
+                            <li><a href="#program" data-i18n="navProgram">2026/2027 Programı</a></li>
+                            <li><a href="#afisler" data-i18n="navPosters">Konuşmacı Afişleri</a></li>
+                            <li><a href="#kayitlar" data-i18n="navRecordings">Kayıtlar &amp; Arşiv</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 data-i18n="fColRes">Kurumsal</h4>
+                        <ul>
+                            <li><a href="https://insmuh.itu.edu.tr" target="_blank" rel="noopener">İTÜ İnşaat Mühendisliği</a></li>
+                            <li><a href="https://insmuh.itu.edu.tr/haberdetay/2026/11/12/itu-tu-ortak-web-seminerleri-2026-2027" target="_blank" rel="noopener">Resmi 2026/2027 Sayfası</a></li>
+                            <li><a href="https://civileng.tongji.edu.cn/en/" target="_blank" rel="noopener">Tongji Civil Engineering</a></li>
+                            <li><a href="itu-tongji-2026-2027.ics" download>Takvim Dosyası (.ics)</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 data-i18n="navContact">İletişim</h4>
+                        <ul>
+                            <li><a href="mailto:insaatmuh@itu.edu.tr"><i class="fas fa-envelope" style="margin-right:6px;opacity:0.65;"></i>insaatmuh@itu.edu.tr</a></li>
+                            <li><a href="tel:+902122853415"><i class="fas fa-phone" style="margin-right:6px;opacity:0.65;"></i>+90 (212) 285 34 15</a></li>
+                            <li><a href="#iletisim"><i class="fas fa-map-marker-alt" style="margin-right:6px;opacity:0.65;"></i>İTÜ İnşaat Fakültesi, Maslak</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026–2027 İTÜ – Tongji Üniversitesi Ortak Web Seminerleri · İTÜ İnşaat Mühendisliği Bölümü</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════ MODALS ═══════════════ -->
+    <div class="modal-backdrop" id="posterModal" onclick="if(event.target===this) closeModal('posterModal')">
+        <div class="modal-box lightbox">
+            <button class="modal-close" type="button" onclick="closeModal('posterModal')" aria-label="Kapat">&times;</button>
+            <img id="lightboxImg" src="" alt="Seminer Afişi">
+            <div style="display:flex;justify-content:center;gap:0.8rem;flex-wrap:wrap;align-items:center;">
+                <span id="lightboxCaption" style="font-size:0.88rem;color:var(--text-secondary);"></span>
+                <a id="lightboxDownload" href="" download class="btn-mini"><i class="fas fa-download"></i> <span data-i18n="dlPoster">Afişi İndir</span></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" id="detailModal" onclick="if(event.target===this) closeModal('detailModal')">
+        <div class="modal-box">
+            <button class="modal-close" type="button" onclick="closeModal('detailModal')" aria-label="Kapat">&times;</button>
+            <div id="detailModalContent"></div>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" id="videoModal" onclick="if(event.target===this) closeVideoModal()">
+        <div class="modal-box">
+            <button class="modal-close" type="button" onclick="closeVideoModal()" aria-label="Kapat">&times;</button>
+            <h3 id="videoModalTitle" style="font-family:'Playfair Display',serif;font-size:1.3rem;padding-right:2.5rem;"></h3>
+            <div class="video-frame-wrap" id="videoFrameWrap"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data.js"></script>
+    <script>
+        let currentLang = 'tr';
+        let currentFilter = 'all';
+        let showAllPostersState = false;
+
+        const I18N = {
+            tr: {
+                navSub: "Web Seminerleri",
+                navHome: "Ana Sayfa",
+                navAbout: "Hakkında",
+                navProgram: "2026/2027 Programı",
+                navPosters: "Afişler",
+                navRecordings: "Kayıtlar & Arşiv",
+                navContact: "İletişim",
+                navZoom: "Zoom'a Katıl",
+                heroPill: "2026–2027 Serisi Devam Ediyor · Her Çarşamba Çevrimiçi",
+                heroYearBold: "2026 / 2027",
+                heroYearRest: "Akademik Yılı",
+                heroTitleLine2: "Ortak Web Seminerleri",
+                heroSubtitle: "<strong>İstanbul Teknik Üniversitesi</strong> ve <strong>Tongji Üniversitesi</strong> İnşaat Mühendisliği Bölümleri iş birliğiyle düzenlenen uluslararası çevrimiçi akademik seminer serisi; yapı, deprem, geoteknik, malzeme, hidrolik, ulaştırma ve yapım yönetimi alanlarındaki güncel araştırmaları buluşturuyor.",
+                metaDateLbl: "Dönem",
+                metaDateVal: "Kasım 2026 – Şubat 2027",
+                metaDateSub: "12 Uluslararası Seminer",
+                metaTimeLbl: "Gün & Saat",
+                metaTimeVal: "Çarşamba · 15:30",
+                metaTimeSub: "İstanbul (GMT+3) · 20:30 Şanghay",
+                metaPlaceLbl: "Platform",
+                metaPlaceVal: "Zoom (Çevrimiçi)",
+                badgeSeries: "SERİ",
+                btnJoinZoom: "Zoom ile Katıl",
+                btnViewProgram: "Seminer Programı",
+                cdLabel: "Sıradaki Seminere Kalan Süre",
+                cdDays: "Gün", cdHours: "Saat", cdMins: "Dakika", cdSecs: "Saniye",
+                miniListTitle: "Yaklaşan Seminerler",
+                passLabel: "Parola",
+                stripTitle: "Geçmiş Seminer Kayıtları & 2025/2026 Serisi Arşivi",
+                stripSub: "Önceki dönem (2025/2026) ve tamamlanan 2026/2027 seminerlerinin video kayıtları bu sitede arşivlenecektir.",
+                stripBtn: "Kayıtlar & Arşive Git",
+                zoomBoxTitle: "Çevrimiçi Katılım Bilgileri (Zoom)",
+                zoomIdLbl: "Toplantı Kimliği",
+                zoomTimeLbl: "Saat",
+                copyInfo: "Bilgileri Kopyala",
+                aboutLabel: "Hakkında",
+                aboutTitle: "İki Köklü Mühendislik Geleneği,<br><em>Ortak Akademik Vizyon</em>",
+                aboutP1: "İstanbul Teknik Üniversitesi (İTÜ) İnşaat Mühendisliği Bölümü ile Çin'in inşaat mühendisliği alanında dünyaca tanınan öncü kurumu Tongji Üniversitesi (TU) arasında yürütülen Ortak Akademik Web Seminerleri, her hafta Çarşamba günü çevrimiçi olarak gerçekleştirilmektedir.",
+                aboutP2: "Seminer serisi; yapı ve deprem mühendisliği, ultra yüksek performanslı beton (UHPC), mühendislik ahşap yapıları, geoteknik, tünelcilik, su kaynakları, sürdürülebilir ulaştırma ve yapım yönetimi gibi alanlarda iki kurumun öğretim üyeleri ile uluslararası konuk araştırmacıları lisans, lisansüstü öğrenciler ve sektör profesyonelleriyle buluşturmaktadır.",
+                statUniv: "Köklü Üniversite",
+                statSem: "Toplam Seminer",
+                statHour: "Her Çarşamba (TR)",
+                dlIcsSmall: "Outlook / Google Takvim",
+                dlIcsTitle: "Tüm Dönem Takvimini İndir (.ics)",
+                dlOfficialSmall: "Resmi Duyuru Sayfası",
+                dlOfficialTitle: "İTÜ İnşaat Mühendisliği",
+                progLabel: "2026 / 2027 Akademik Yılı",
+                progTitle: "Seminer <em>Programı</em>",
+                progLead: "Tüm seminerler Çarşamba günleri 15:30 (İstanbul) / 20:30 (Şanghay) saatlerinde Zoom üzerinden ücretsiz ve herkese açık olarak gerçekleştirilir.",
+                fAll: "Tümü (12)", fUpcoming: "Yaklaşanlar", fPast: "Tamamlananlar", fTu: "Tongji / Uluslararası",
+                postersLabel: "Görsel Duyurular",
+                postersTitle: "Konuşmacı <em>Afişleri</em>",
+                postersLead: "Seminer duyuru afişlerini yüksek çözünürlüklü olarak inceleyebilir ve paylaşmak üzere indirebilirsiniz.",
+                showAllPosters: "Tüm 2026/2027 Afişlerini Göster",
+                showFeaturedPosters: "Yalnızca Öne Çıkan Afişleri Göster",
+                recLabel: "Video Arşivi & Geçmiş Seriler",
+                recTitle: "Seminer Kayıtları & <em>Arşiv</em>",
+                recLead: "Tamamlanan 2026/2027 seminerleri ile 2025/2026 dönemine ait geçmiş seminerlerin listesi ve video kayıt alanı.",
+                recBannerTitle: "Geçmiş Seminer Kayıtları Çok Yakında Burada",
+                recBannerText: "Geçmiş seminerlerin video kayıtları düzenlenmektedir. Kayıt bağlantıları eklendiğinde her seminerin yanındaki <strong>\"Kayıt Yakında\"</strong> etiketi otomatik olarak tıklanabilir <strong>\"Kaydı İzle\"</strong> butonuna dönüşecektir.",
+                arch2526Title: "2025 / 2026 İTÜ – Tongji Seminer Serisi",
+                arch2526Sub: "3 Aralık 2025 – 29 Nisan 2026 · 6 Seminer",
+                completedLbl: "Tamamlandı",
+                rec2627Title: "2026/2027 Tamamlanan Seminerler",
+                sideArchTitle: "İTÜ 2025/2026 Duyuru Sayfası",
+                sideArchDesc: "Geçen dönemin İTÜ İnşaat Mühendisliği web sitesindeki resmi duyuru arşivi.",
+                sideArchGo: "Sayfaya Git →",
+                footerDesc: "İstanbul Teknik Üniversitesi İnşaat Mühendisliği Bölümü ve Tongji Üniversitesi College of Civil Engineering ortak akademik web seminerleri platformu.",
+                fColLinks: "Hızlı Bağlantılar",
+                fColRes: "Kurumsal",
+                dlPoster: "Afişi İndir",
+                statusNext: "Sıradaki Seminer",
+                statusUpcoming: "Yaklaşıyor",
+                statusPast: "Tamamlandı",
+                btnPoster: "Afişi İncele",
+                btnDetails: "Özet & Özgeçmiş",
+                btnWatch: "Kaydı İzle",
+                btnRecSoon: "Kayıt Yakında",
+                btnZoomSmall: "Zoom'a Katıl",
+                btnPdf: "Özgeçmiş & Özet (PDF)",
+                featuredTag: "Güncel Afiş",
+                zoomCopied: "Zoom bağlantı bilgileri panoya kopyalandı!"
+            },
+            en: {
+                navSub: "Joint Webinars",
+                navHome: "Home",
+                navAbout: "About",
+                navProgram: "2026/2027 Program",
+                navPosters: "Posters",
+                navRecordings: "Recordings & Archive",
+                navContact: "Contact",
+                navZoom: "Join Zoom",
+                heroPill: "2026–2027 Series Ongoing · Online Every Wednesday",
+                heroYearBold: "2026 / 2027",
+                heroYearRest: "Academic Year",
+                heroTitleLine2: "Joint Academic Webinars",
+                heroSubtitle: "An international online academic seminar series jointly organized by the Departments of Civil Engineering at <strong>Istanbul Technical University (ITU)</strong> and <strong>Tongji University</strong>, bringing together cutting-edge research across structural, seismic, geotechnical, materials, hydraulic, transport, and construction engineering.",
+                metaDateLbl: "Season",
+                metaDateVal: "Nov 2026 – Feb 2027",
+                metaDateSub: "12 International Webinars",
+                metaTimeLbl: "Day & Time",
+                metaTimeVal: "Wednesday · 15:30",
+                metaTimeSub: "Istanbul (GMT+3) · 20:30 Shanghai",
+                metaPlaceLbl: "Platform",
+                metaPlaceVal: "Zoom (Online)",
+                badgeSeries: "SERIES",
+                btnJoinZoom: "Join via Zoom",
+                btnViewProgram: "View Program",
+                cdLabel: "Countdown to Next Webinar",
+                cdDays: "Days", cdHours: "Hours", cdMins: "Mins", cdSecs: "Secs",
+                miniListTitle: "Upcoming Webinars",
+                passLabel: "Passcode",
+                stripTitle: "Past Webinar Recordings & 2025/2026 Series Archive",
+                stripSub: "Video recordings from the 2025/2026 season and completed 2026/2027 sessions will be archived here.",
+                stripBtn: "View Recordings & Archive",
+                zoomBoxTitle: "Online Participation (Zoom)",
+                zoomIdLbl: "Meeting ID",
+                zoomTimeLbl: "Time",
+                copyInfo: "Copy Details",
+                aboutLabel: "About the Series",
+                aboutTitle: "Two Engineering Traditions,<br><em>One Shared Vision</em>",
+                aboutP1: "Jointly hosted by the Department of Civil Engineering at Istanbul Technical University (ITU) and the College of Civil Engineering at Tongji University, this weekly online webinar series fosters international academic exchange every Wednesday.",
+                aboutP2: "Covering structural and earthquake engineering, UHPC, engineered timber structures, geotechnics, tunneling, water resources, sustainable transportation, and construction management, the series connects faculty, graduate students, and industry practitioners worldwide.",
+                statUniv: "Partner Universities",
+                statSem: "Total Webinars",
+                statHour: "Wednesdays (TR)",
+                dlIcsSmall: "Outlook / Google Calendar",
+                dlIcsTitle: "Download Full Schedule (.ics)",
+                dlOfficialSmall: "Official Announcement",
+                dlOfficialTitle: "ITU Civil Engineering",
+                progLabel: "2026 / 2027 Academic Year",
+                progTitle: "Webinar <em>Program</em>",
+                progLead: "All webinars are held online via Zoom on Wednesdays at 15:30 (Istanbul) / 20:30 (Shanghai) and are free and open to all.",
+                fAll: "All (12)", fUpcoming: "Upcoming", fPast: "Completed", fTu: "Tongji / International",
+                postersLabel: "Visual Announcements",
+                postersTitle: "Speaker <em>Posters</em>",
+                postersLead: "Browse high-resolution speaker posters and download them for sharing across academic channels.",
+                showAllPosters: "Show All 2026/2027 Posters",
+                showFeaturedPosters: "Show Featured Posters Only",
+                recLabel: "Video Archive & Past Seasons",
+                recTitle: "Recordings & <em>Archive</em>",
+                recLead: "Completed 2026/2027 sessions and the full 2025/2026 inaugural webinar archive.",
+                recBannerTitle: "Past Webinar Recordings Coming Soon",
+                recBannerText: "Video recordings of past seminars are currently being prepared. Once recording links are added, each <strong>\"Recording Soon\"</strong> badge will automatically become a clickable <strong>\"Watch Recording\"</strong> button.",
+                arch2526Title: "2025 / 2026 ITU – Tongji Webinar Series",
+                arch2526Sub: "3 December 2025 – 29 April 2026 · 6 Webinars",
+                completedLbl: "Completed",
+                rec2627Title: "2026/2027 Completed Sessions",
+                sideArchTitle: "ITU 2025/2026 Archive Page",
+                sideArchDesc: "Official announcement page of the inaugural 2025/2026 series on ITU Civil Engineering website.",
+                sideArchGo: "Visit Page →",
+                footerDesc: "Joint academic civil engineering webinar portal by Istanbul Technical University and Tongji University.",
+                fColLinks: "Quick Links",
+                fColRes: "Institutions",
+                dlPoster: "Download Poster",
+                statusNext: "Next Webinar",
+                statusUpcoming: "Upcoming",
+                statusPast: "Completed",
+                btnPoster: "View Poster",
+                btnDetails: "Abstract & Bio",
+                btnWatch: "Watch Recording",
+                btnRecSoon: "Recording Soon",
+                btnZoomSmall: "Join Zoom",
+                btnPdf: "Bio & Abstract (PDF)",
+                featuredTag: "Official Poster",
+                zoomCopied: "Zoom details copied to clipboard!"
+            }
+        };
+
+        function t(key) { return (I18N[currentLang] && I18N[currentLang][key]) || key; }
+
+        function getSeminarStart(dateIso) {
+            return new Date(dateIso + 'T15:30:00+03:00');
+        }
+
+        function getSeminarEnd(dateIso) {
+            return new Date(dateIso + 'T17:00:00+03:00');
+        }
+
+        function computeStatuses() {
+            const now = new Date();
+            let nextAssigned = false;
+            return window.SEMINARS_2026_2027.map(s => {
+                const isPast = getSeminarEnd(s.dateIso) < now;
+                let status = 'upcoming';
+                if (isPast) {
+                    status = 'past';
+                } else if (!nextAssigned) {
+                    status = 'next';
+                    nextAssigned = true;
+                }
+                return { ...s, status };
+            });
+        }
+
+        function applyTranslations() {
+            document.documentElement.lang = currentLang;
+            document.getElementById('btnLangTr').classList.toggle('active', currentLang === 'tr');
+            document.getElementById('btnLangEn').classList.toggle('active', currentLang === 'en');
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (I18N[currentLang][key] !== undefined) {
+                    el.innerHTML = I18N[currentLang][key];
+                }
+            });
+            document.getElementById('toggleAllPostersLabel').textContent = showAllPostersState ? t('showFeaturedPosters') : t('showAllPosters');
+        }
+
+        function setLang(lang) {
+            currentLang = lang;
+            applyTranslations();
+            renderAll();
+        }
+
+        function renderHeroAndCountdown() {
+            const list = computeStatuses();
+            const nextSem = list.find(s => s.status === 'next') || list[list.length - 1];
+            const upcoming = list.filter(s => s.status !== 'past').slice(0, 4);
+
+            // Spotlight card
+            const spotWrap = document.getElementById('nextSpotlightWrap');
+            if (nextSem) {
+                const dateTxt = currentLang === 'tr' ? nextSem.dateDisplayTr : nextSem.dateDisplayEn;
+                const thumbHtml = nextSem.poster
+                    ? `<img src="${nextSem.poster}" alt="${nextSem.speaker}" class="next-spotlight-thumb" onclick="openPosterModal('${nextSem.id}')">`
+                    : `<div class="next-spotlight-thumb" style="display:flex;align-items:center;justify-content:center;background:#101c33;color:var(--gold);font-family:'Playfair Display',serif;font-weight:700;">${nextSem.day} ${currentLang==='tr'?nextSem.monthTr:nextSem.monthEn}</div>`;
+
+                spotWrap.innerHTML = `
+                    <div class="next-spotlight">
+                        ${thumbHtml}
+                        <div>
+                            <div class="next-spotlight-date">${dateTxt} · 15:30 TR</div>
+                            <div class="next-spotlight-speaker">${nextSem.speaker}</div>
+                            <div class="next-spotlight-title">${nextSem.titleEn}</div>
+                            <div class="next-spotlight-actions">
+                                ${nextSem.poster ? `<button type="button" class="btn-mini" onclick="openPosterModal('${nextSem.id}')"><i class="fas fa-image"></i> ${t('btnPoster')}</button>` : ''}
+                                <button type="button" class="btn-mini ghost" onclick="openDetailModal('${nextSem.id}')"><i class="fas fa-align-left"></i> ${t('btnDetails')}</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Mini schedule
+            const miniEl = document.getElementById('heroMiniSchedule');
+            miniEl.innerHTML = upcoming.map(s => `
+                <li class="${s.status === 'next' ? 'is-next' : ''}" onclick="openDetailModal('${s.id}')">
+                    <span class="ms-date">${s.day} ${currentLang === 'tr' ? s.monthTr : s.monthEn}</span>
+                    <div class="ms-info">
+                        <div class="ms-speaker">${s.speaker}</div>
+                        <div class="ms-topic">${s.titleEn}</div>
+                    </div>
+                    <span class="ms-dot" title="${s.status === 'next' ? t('statusNext') : t('statusUpcoming')}"></span>
+                </li>
+            `).join('');
+
+            window._nextSeminarDate = nextSem ? getSeminarStart(nextSem.dateIso) : null;
+            tickCountdown();
+        }
+
+        function tickCountdown() {
+            const target = window._nextSeminarDate;
+            if (!target) return;
+            const diff = target - new Date();
+            const pad = n => String(Math.max(0, n)).padStart(2, '0');
+            if (diff <= 0) {
+                document.getElementById('cd-days').textContent = '00';
+                document.getElementById('cd-hours').textContent = '00';
+                document.getElementById('cd-mins').textContent = '00';
+                document.getElementById('cd-secs').textContent = '00';
+                return;
+            }
+            document.getElementById('cd-days').textContent = pad(Math.floor(diff / 86400000));
+            document.getElementById('cd-hours').textContent = pad(Math.floor((diff % 86400000) / 3600000));
+            document.getElementById('cd-mins').textContent = pad(Math.floor((diff % 3600000) / 60000));
+            document.getElementById('cd-secs').textContent = pad(Math.floor((diff % 60000) / 1000));
+        }
+
+        function setProgramFilter(f, btn) {
+            currentFilter = f;
+            document.querySelectorAll('#programFilters .filter-btn').forEach(b => b.classList.remove('active'));
+            if (btn) btn.classList.add('active');
+            renderProgram();
+        }
+
+        function renderProgram() {
+            const list = computeStatuses().filter(s => {
+                if (currentFilter === 'all') return true;
+                if (currentFilter === 'upcoming') return s.status !== 'past';
+                if (currentFilter === 'past') return s.status === 'past';
+                return s.hostSide === currentFilter;
+            });
+
+            const container = document.getElementById('programList');
+            container.innerHTML = list.map(s => {
+                const statusPill = s.status === 'next'
+                    ? `<span class="pill pill-next"><i class="fas fa-circle" style="font-size:0.45rem;"></i> ${t('statusNext')}</span>`
+                    : (s.status === 'past'
+                        ? `<span class="pill pill-past"><i class="fas fa-check"></i> ${t('statusPast')}</span>`
+                        : `<span class="pill pill-upcoming">${t('statusUpcoming')}</span>`);
+
+                const hostPill = s.hostSide === 'ITU'
+                    ? `<span class="pill pill-itu">İTÜ</span>`
+                    : `<span class="pill pill-tu">${currentLang === 'tr' ? s.affiliationTr : s.affiliationEn}</span>`;
+
+                const aff = currentLang === 'tr' ? s.affiliationTr : s.affiliationEn;
+
+                let videoAction = '';
+                if (s.status === 'past') {
+                    if (s.videoUrl) {
+                        videoAction = `<button type="button" class="card-btn primary" onclick="openVideoModal('${s.titleEn.replace(/'/g, "\\'")}', '${s.videoUrl}')"><i class="fas fa-play-circle"></i> ${t('btnWatch')}</button>`;
+                    } else {
+                        videoAction = `<span class="card-btn video-soon"><i class="fas fa-film"></i> ${t('btnRecSoon')}</span>`;
+                    }
+                } else if (s.status === 'next') {
+                    videoAction = `<a href="${window.WEBINAR_SITE_CONFIG.zoomUrl}" target="_blank" rel="noopener" class="card-btn primary"><i class="fas fa-video"></i> ${t('btnZoomSmall')}</a>`;
+                }
+
+                return `
+                    <article class="seminar-card is-${s.status}">
+                        <div class="sem-date-box">
+                            <span class="sem-day">${s.day}</span>
+                            <span class="sem-month">${currentLang === 'tr' ? s.monthTr : s.monthEn}</span>
+                            <span class="sem-year">${s.year}</span>
+                        </div>
+                        <div>
+                            <div class="sem-badges">${statusPill}${hostPill}</div>
+                            <h3 class="sem-title">${s.titleEn}</h3>
+                            ${currentLang === 'tr' ? `<div class="sem-title-sub">${s.titleTr}</div>` : ''}
+                            <div class="sem-speaker-row">
+                                <span><i class="fas fa-user-tie" style="margin-right:6px;opacity:0.75;"></i>${s.speaker}</span>
+                                <span class="aff">· ${aff}</span>
+                            </div>
+                        </div>
+                        <div class="sem-actions">
+                            ${videoAction}
+                            ${s.poster ? `<button type="button" class="card-btn" onclick="openPosterModal('${s.id}')"><i class="fas fa-image"></i> ${t('btnPoster')}</button>` : ''}
+                            <button type="button" class="card-btn" onclick="openDetailModal('${s.id}')"><i class="fas fa-align-left"></i> ${t('btnDetails')}</button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function toggleAllPosters() {
+            showAllPostersState = !showAllPostersState;
+            document.getElementById('toggleAllPostersLabel').textContent = showAllPostersState ? t('showFeaturedPosters') : t('showAllPosters');
+            renderPosters();
+        }
+
+        function renderPosters() {
+            const withPosters = window.SEMINARS_2026_2027.filter(s => s.poster);
+            // Put featured posters from user's Afişler/ folder first!
+            const sorted = [
+                ...withPosters.filter(s => s.isFeaturedPoster),
+                ...withPosters.filter(s => !s.isFeaturedPoster)
+            ];
+            const toShow = showAllPostersState ? sorted : sorted.filter(s => s.isFeaturedPoster);
+            const toggleWrap = document.querySelector('.gallery-toggle-wrap');
+            if (toggleWrap) toggleWrap.style.display = (sorted.length > sorted.filter(s => s.isFeaturedPoster).length) ? '' : 'none';
+            const grid = document.getElementById('postersGrid');
+
+            grid.innerHTML = toShow.map(s => `
+                <div class="poster-card ${s.isFeaturedPoster ? 'featured' : ''}">
+                    <div class="poster-img-wrap" onclick="openPosterModal('${s.id}')">
+                        ${s.isFeaturedPoster ? `<span class="poster-featured-tag"><i class="fas fa-star"></i> ${t('featuredTag')}</span>` : ''}
+                        <img src="${s.poster}" alt="${s.speaker}" loading="lazy">
+                        <div class="poster-overlay"><span><i class="fas fa-expand"></i> ${t('btnPoster')}</span></div>
+                    </div>
+                    <div class="poster-meta">
+                        <div class="poster-meta-date">${currentLang === 'tr' ? s.dateDisplayTr : s.dateDisplayEn}</div>
+                        <h3>${s.speaker}</h3>
+                        <p>${s.titleEn}</p>
+                        <div class="poster-meta-actions">
+                            <button type="button" class="card-btn" onclick="openPosterModal('${s.id}')"><i class="fas fa-search-plus"></i> ${t('btnPoster')}</button>
+                            <a href="${s.poster}" download class="card-btn"><i class="fas fa-download"></i> ${t('dlPoster')}</a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderArchiveAndRecordings() {
+            const list25 = document.getElementById('archive2025List');
+            list25.innerHTML = window.SEMINARS_2025_2026.map(s => {
+                const videoBtn = s.videoUrl
+                    ? `<button type="button" class="video-chip ready" onclick="openVideoModal('${s.titleEn.replace(/'/g, "\\'")}', '${s.videoUrl}')"><i class="fas fa-play"></i> ${t('btnWatch')}</button>`
+                    : `<span class="video-chip"><i class="fas fa-film"></i> ${t('btnRecSoon')}</span>`;
+                return `
+                    <li>
+                        <span class="talk-date">${s.day} ${currentLang === 'tr' ? s.monthTr : s.monthEn}<small>${s.year}</small></span>
+                        <div>
+                            <div class="talk-title">${s.titleEn}</div>
+                            <span class="talk-speakers">${s.speaker} (${currentLang === 'tr' ? s.affiliationTr : s.affiliationEn})</span>
+                        </div>
+                        ${videoBtn}
+                    </li>
+                `;
+            }).join('');
+
+            const completed26 = computeStatuses().filter(s => s.status === 'past');
+            const list26 = document.getElementById('completed2026List');
+            list26.innerHTML = completed26.map(s => {
+                const videoBtn = s.videoUrl
+                    ? `<button type="button" class="video-chip ready" onclick="openVideoModal('${s.titleEn.replace(/'/g, "\\'")}', '${s.videoUrl}')"><i class="fas fa-play"></i> ${t('btnWatch')}</button>`
+                    : `<span class="video-chip"><i class="fas fa-film"></i> ${t('btnRecSoon')}</span>`;
+                return `
+                    <li style="grid-template-columns: 52px 1fr; row-gap: 0.45rem;">
+                        <span class="talk-date">${s.day} ${currentLang === 'tr' ? s.monthTr : s.monthEn}</span>
+                        <div>
+                            <div class="talk-title" style="font-size:0.86rem;">${s.speaker}</div>
+                            <span class="talk-speakers" style="font-size:0.76rem;">${s.titleEn}</span>
+                            <div style="margin-top:0.45rem;">${videoBtn}</div>
+                        </div>
+                    </li>
+                `;
+            }).join('');
+        }
+
+        function openPosterModal(id) {
+            const s = window.SEMINARS_2026_2027.find(x => x.id === id);
+            if (!s || !s.poster) return;
+            document.getElementById('lightboxImg').src = s.poster;
+            document.getElementById('lightboxCaption').textContent = `${s.speaker} — ${currentLang === 'tr' ? s.dateDisplayTr : s.dateDisplayEn}`;
+            document.getElementById('lightboxDownload').href = s.poster;
+            document.getElementById('posterModal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openDetailModal(id) {
+            const s = window.SEMINARS_2026_2027.find(x => x.id === id);
+            if (!s) return;
+            const dateStr = currentLang === 'tr' ? s.dateDisplayTr : s.dateDisplayEn;
+            const aff = currentLang === 'tr' ? s.affiliationTr : s.affiliationEn;
+            const abs = currentLang === 'tr' ? s.abstractTr : s.abstractEn;
+            const bio = currentLang === 'tr' ? s.bioTr : s.bioEn;
+
+            document.getElementById('detailModalContent').innerHTML = `
+                <div class="${s.poster ? 'detail-modal-grid' : ''}">
+                    ${s.poster ? `<img src="${s.poster}" alt="${s.speaker}" class="detail-modal-poster" onclick="closeModal('detailModal'); openPosterModal('${s.id}')">` : ''}
+                    <div class="detail-modal-body">
+                        <span class="pill pill-upcoming">${dateStr} · 15:30 TR / 20:30 CN</span>
+                        <h2>${s.titleEn}</h2>
+                        ${currentLang === 'tr' ? `<p style="color:var(--gold-light);font-size:0.9rem;margin-bottom:0.6rem;">${s.titleTr}</p>` : ''}
+                        <p><strong style="color:var(--text-primary);">${s.speaker}</strong> · ${aff}</p>
+                        <h4>${currentLang === 'tr' ? 'Sunum Özeti' : 'Abstract'}</h4>
+                        <p>${abs}</p>
+                        <h4>${currentLang === 'tr' ? 'Konuşmacı Hakkında' : 'Speaker Biography'}</h4>
+                        <p>${bio}</p>
+                        <div style="display:flex;gap:0.7rem;flex-wrap:wrap;margin-top:1.4rem;">
+                            <a href="${window.WEBINAR_SITE_CONFIG.zoomUrl}" target="_blank" rel="noopener" class="card-btn primary"><i class="fas fa-video"></i> ${t('navZoom')}</a>
+                            ${s.pdfUrl ? `<a href="${s.pdfUrl}" target="_blank" rel="noopener" class="card-btn"><i class="fas fa-file-pdf"></i> ${t('btnPdf')}</a>` : ''}
+                            ${s.poster ? `<a href="${s.poster}" download class="card-btn"><i class="fas fa-download"></i> ${t('dlPoster')}</a>` : ''}
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.getElementById('detailModal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openVideoModal(title, url) {
+            const ytMatch = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+            if (ytMatch) {
+                document.getElementById('videoModalTitle').textContent = title;
+                document.getElementById('videoFrameWrap').innerHTML = `<iframe src="https://www.youtube.com/embed/${ytMatch[1]}?autoplay=1" allowfullscreen allow="autoplay; encrypted-media"></iframe>`;
+                document.getElementById('videoModal').classList.add('open');
+                document.body.style.overflow = 'hidden';
+            } else {
+                window.open(url, '_blank', 'noopener');
+            }
+        }
+
+        function closeVideoModal() {
+            document.getElementById('videoFrameWrap').innerHTML = '';
+            closeModal('videoModal');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        function showToast(msg) {
+            const el = document.getElementById('toast');
+            el.textContent = msg;
+            el.classList.add('show');
+            setTimeout(() => el.classList.remove('show'), 2600);
+        }
+
+        async function copyZoomInfo() {
+            const cfg = window.WEBINAR_SITE_CONFIG;
+            const txt = `İTÜ – Tongji Ortak Web Seminerleri\nZoom: ${cfg.zoomUrl}\nMeeting ID: ${cfg.zoomId}\nPasscode: ${cfg.zoomPass}`;
+            try { await navigator.clipboard.writeText(txt); } catch (_) {}
+            showToast(t('zoomCopied'));
+        }
+
+        function renderAll() {
+            const cfg = window.WEBINAR_SITE_CONFIG;
+            ['navZoomBtn', 'mobileZoomBtn', 'heroZoomBtn', 'aboutZoomBtn'].forEach(id => {
+                const a = document.getElementById(id);
+                if (a) a.href = cfg.zoomUrl;
+            });
+            renderHeroAndCountdown();
+            renderProgram();
+            renderPosters();
+            renderArchiveAndRecordings();
+        }
+
+        // Init
+        window.addEventListener('load', () => {
+            setTimeout(() => document.getElementById('preloader').classList.add('hidden'), 550);
+        });
+        setTimeout(() => document.getElementById('preloader').classList.add('hidden'), 2200);
+
+        applyTranslations();
+        renderAll();
+        setInterval(tickCountdown, 1000);
+
+        // Navbar scroll
+        const navbar = document.getElementById('navbar');
+        const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 80);
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        // Scroll reveal
+        (function initReveal() {
+            const els = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                els.forEach(e => e.classList.add('active'));
+                return;
+            }
+            const io = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { rootMargin: '0px 0px -60px 0px' });
+            els.forEach(e => io.observe(e));
+        })();
+
+        // Custom cursor
+        (function initCursor() {
+            if (!window.matchMedia('(pointer: fine)').matches) return;
+            const cursor = document.getElementById('cursor');
+            const follower = document.getElementById('cursor-follower');
+            document.addEventListener('mousemove', e => {
+                cursor.style.left = follower.style.left = e.clientX + 'px';
+                cursor.style.top = follower.style.top = e.clientY + 'px';
+            });
+        })();
+
+        // Hamburger menu
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        function toggleMenu(open) {
+            hamburger.classList.toggle('open', open);
+            hamburger.setAttribute('aria-expanded', open);
+            mobileMenu.classList.toggle('open', open);
+            document.body.style.overflow = open ? 'hidden' : '';
+        }
+        hamburger.addEventListener('click', () => toggleMenu(!mobileMenu.classList.contains('open')));
+        mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => toggleMenu(false)));
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                toggleMenu(false);
+                closeModal('posterModal');
+                closeModal('detailModal');
+                closeVideoModal();
+            }
+        });
+    </script>
+</body>
+
+</html>

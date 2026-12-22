@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ITU Insaat Muhendisligi//ITU-Tongji Ortak Web Seminerleri 2026-2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İTÜ – Tongji Web Seminerleri & Duyuru Hatırlatıcıları
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VTIMEZONE
+TZID:Europe/Istanbul
+X-LIC-LOCATION:Europe/Istanbul
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:itu-tu-sem-20261209@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20261209T153000
+DTEND;TZID=Europe/Istanbul:20261209T163000
+SUMMARY:[İTÜ-Tongji Webinar] Prof. Dr. Wu Hao – UHPC Static & Dynamic Behaviors
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Static and Dynamic Mechanical Behaviors of UHPC with Various Fiber Contents and Types: Test and 3D Mesoscale Simulation\nKonuşmacı: Prof. Dr. Wu Hao (Tongji University\, ILEE)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Prof. Dr. Wu Hao)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20261211@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20261211T100000
+DTEND;TZID=Europe/Istanbul:20261211T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 16 Aralık Semineri – Dr. Fırat Doğu Akın (İTÜ)
+DESCRIPTION:16 Aralık Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş/PDF iletimi\n2) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler mobil bildirim + e-posta) duyurusu iletimi\n3) Konuyla ilgili (Yapı İşletmesi) genç öğretim üyelerine/araştırmacılara kişisel davet gönderimi\n\nKonu: Priority-Driven Optimization of Financing Costs and Resource Fluctuations in Construction Scheduling\nKonuşmacı: Dr. Fırat Doğu Akın (İTÜ)
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:16 Aralık İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20261216@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20261216T153000
+DTEND;TZID=Europe/Istanbul:20261216T163000
+SUMMARY:[İTÜ-Tongji Webinar] Dr. Fırat Doğu Akın – Construction Scheduling Optimization
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Priority-Driven Optimization of Financing Costs and Resource Fluctuations in Construction Scheduling\nKonuşmacı: Dr. Fırat Doğu Akın (İTÜ)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Dr. Fırat Doğu Akın)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20261225@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20261225T100000
+DTEND;TZID=Europe/Istanbul:20261225T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 30 Aralık Semineri – Tian-Hua Deng (Tongji Üniv.)
+DESCRIPTION:30 Aralık Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) İTÜ web sayfasında Özgeçmiş & Özet PDF yüklenmiş mi kontrol et\n2) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş iletimi\n3) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n4) Betonarme & Yapı Statiği grubundaki genç hocalara kişisel davet gönderimi\n\nKonu: From Seismic Damage Mechanisms to Low-Damage Design: Seismic Performance and Resilience Enhancement of RC Tall Wall Structures
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:30 Aralık İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20261230@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20261230T153000
+DTEND;TZID=Europe/Istanbul:20261230T163000
+SUMMARY:[İTÜ-Tongji Webinar] Tian-Hua Deng – Low-Damage Design of RC Tall Wall Structures
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: From Seismic Damage Mechanisms to Low-Damage Design: Seismic Performance and Resilience Enhancement of RC Tall Wall Structures\nKonuşmacı: Tian-Hua Deng (Tongji Üniversitesi)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Tian-Hua Deng)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20270108@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270108T100000
+DTEND;TZID=Europe/Istanbul:20270108T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 13 Ocak Semineri – Doç. Dr. E. Ece Eseller-Bayat (İTÜ)
+DESCRIPTION:13 Ocak Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş/PDF iletimi\n2) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n3) Geoteknik & Deprem çalışma grubundaki genç hocalara kişisel davet gönderimi\n\nKonu: Research and Education Schemes on Geotechnical Engineering for Earthquake-Resistant Design
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:13 Ocak İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20270113@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270113T153000
+DTEND;TZID=Europe/Istanbul:20270113T163000
+SUMMARY:[İTÜ-Tongji Webinar] Doç. Dr. Ece Bayat – Geotechnical Earthquake-Resistant Design
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Research and Education Schemes on Geotechnical Engineering for Earthquake-Resistant Design\nKonuşmacı: Doç. Dr. E. Ece Eseller-Bayat (İTÜ)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Doç. Dr. Ece Bayat)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20270115@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270115T100000
+DTEND;TZID=Europe/Istanbul:20270115T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 20 Ocak Semineri – Xiaobin Song (Tongji Üniv.)
+DESCRIPTION:20 Ocak Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) İTÜ web sayfasında Özgeçmiş & Özet PDF yüklenmiş mi kontrol et\n2) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş iletimi\n3) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n4) Ahşap ve Çelik Yapılar & Yapı Statiği grubundaki genç hocalara kişisel davet gönderimi\n\nKonu: Experimental and Numerical Analysis on Progressive Collapse of Glulam Timber Frames
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:20 Ocak İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20270120@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270120T153000
+DTEND;TZID=Europe/Istanbul:20270120T163000
+SUMMARY:[İTÜ-Tongji Webinar] Xiaobin Song – Progressive Collapse of Glulam Timber Frames
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Experimental and Numerical Analysis on Progressive Collapse of Glulam Timber Frames\nKonuşmacı: Xiaobin Song (Tongji Üniversitesi)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Xiaobin Song)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20270122@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270122T100000
+DTEND;TZID=Europe/Istanbul:20270122T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 27 Ocak Semineri – Prof. Ario Ceccotti (İTÜ)
+DESCRIPTION:27 Ocak Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş/PDF iletimi\n2) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n3) Ahşap ve Çelik Yapılar & Deprem grubundaki genç hocalara kişisel davet gönderimi\n\nKonu: Project SOFIE: An Italy–Japan Collaboration on Resilient Multi-Storey Engineered Wood Buildings
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:27 Ocak İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20270127@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270127T153000
+DTEND;TZID=Europe/Istanbul:20270127T163000
+SUMMARY:[İTÜ-Tongji Webinar] Prof. Ario Ceccotti – Project SOFIE Multi-Storey Wood Buildings
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Project SOFIE: An Italy–Japan Collaboration on Resilient Multi-Storey Engineered Wood Buildings\nKonuşmacı: Prof. Ario Ceccotti (İTÜ)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Prof. Ario Ceccotti)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20270129@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270129T100000
+DTEND;TZID=Europe/Istanbul:20270129T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 3 Şubat Semineri – Yan Xu (Tongji Üniv., ILEE)
+DESCRIPTION:3 Şubat Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) İTÜ web sayfasında Özgeçmiş & Özet PDF yüklenmiş mi kontrol et\n2) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş iletimi\n3) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n4) Betonarme, Köprü & Deprem Mühendisliği alanındaki genç hocalara kişisel davet gönderimi\n\nKonu: Application and Seismic Performance Study of Socketed Pre-fabricated Bridge Piers
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:3 Şubat İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20270203@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270203T153000
+DTEND;TZID=Europe/Istanbul:20270203T163000
+SUMMARY:[İTÜ-Tongji Webinar] Yan Xu – Seismic Performance of Pre-fabricated Bridge Piers
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Application and Seismic Performance Study of Socketed Pre-fabricated Bridge Piers\nKonuşmacı: Yan Xu (Tongji Üniversitesi\, ILEE)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Yan Xu)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20270205@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270205T100000
+DTEND;TZID=Europe/Istanbul:20270205T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 10 Şubat Semineri – Dr. Öğr. Üyesi Cem Demir (İTÜ)
+DESCRIPTION:10 Şubat Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş/PDF iletimi\n2) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n3) Betonarme & Yapı Malzemesi grubundaki genç hocalara kişisel davet gönderimi\n\nKonu: Seismic Behavior and Design of Reinforced AAC Panel Buildings: Experiments\, Numerical Models and TBEC Provisions
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:10 Şubat İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20270210@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270210T153000
+DTEND;TZID=Europe/Istanbul:20270210T163000
+SUMMARY:[İTÜ-Tongji Webinar] Dr. Öğr. Üyesi Cem Demir – Reinforced AAC Panel Buildings
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Seismic Behavior and Design of Reinforced AAC Panel Buildings: Experiments\, Numerical Models and TBEC Provisions\nKonuşmacı: Dr. Öğr. Üyesi Cem Demir (İTÜ)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Dr. Öğr. Üyesi Cem Demir)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20270212@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270212T100000
+DTEND;TZID=Europe/Istanbul:20270212T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 17 Şubat Semineri – Dongming Zhang (Tongji Üniv., ILEE)
+DESCRIPTION:17 Şubat Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) İTÜ web sayfasında Özgeçmiş & Özet PDF yüklenmiş mi kontrol et\n2) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş iletimi\n3) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n4) Geoteknik & Tünel/Yeraltı Yapıları alanındaki genç hocalara kişisel davet gönderimi\n\nKonu: Resilience of Large Deformed Shield Tunnel Linings Subjected to Nearby Disturbances: Recovering Mechanism and Application Practice
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:17 Şubat İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20270217@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270217T153000
+DTEND;TZID=Europe/Istanbul:20270217T163000
+SUMMARY:[İTÜ-Tongji Webinar] Dongming Zhang – Resilience of Large Deformed Shield Tunnel Linings
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Resilience of Large Deformed Shield Tunnel Linings Subjected to Nearby Disturbances: Recovering Mechanism and Application Practice\nKonuşmacı: Dongming Zhang (Tongji Üniversitesi\, ILEE)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Dongming Zhang)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-rem-20270219@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270219T100000
+DTEND;TZID=Europe/Istanbul:20270219T103000
+SUMMARY:[DUYURU GÖNDERİMİ] 24 Şubat Semineri – Prof. Dr. Halit Özen (İTÜ)
+DESCRIPTION:24 Şubat Çarşamba semineri için haftalık duyuru kontrol listesi:\n1) Fakülte Sekreteri Muhammed Bey'e lisans duyurusu + afiş/PDF iletimi\n2) LEE Sekreteri Mustafa Bey'e lisansüstü (Kepler) duyurusu iletimi\n3) Ulaştırma Birimi'ndeki genç hocalara ve araştırmacılara kişisel davet gönderimi\n\nKonu: Decarbonizing Türkiye's Transportation Sector: Strategies\, Challenges\, and Future Perspectives
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:24 Şubat İTÜ-Tongji Semineri duyuru gönderim hatırlatması!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-tu-sem-20270224@insmuh.itu.edu.tr
+DTSTAMP:20261207T114500Z
+DTSTART;TZID=Europe/Istanbul:20270224T153000
+DTEND;TZID=Europe/Istanbul:20270224T163000
+SUMMARY:[İTÜ-Tongji Webinar] Prof. Dr. Halit Özen – Decarbonizing Türkiye's Transportation Sector
+LOCATION:Zoom (ID: 913 1619 3877 | Parola: 863923)
+DESCRIPTION:İTÜ – Tongji Üniversitesi İnşaat Mühendisliği Web Seminerleri (2026/2027)\n\nBaşlık: Decarbonizing Türkiye's Transportation Sector: Strategies\, Challenges\, and Future Perspectives\nKonuşmacı: Prof. Dr. Halit Özen (İTÜ)\nSaat: 15:30 (İstanbul) / 20:30 (Şanghay)\n\nZoom Linki: https://zoom.us/j/91316193877?pwd=sbY8N05kb7GnoARQUCDqELP0kwLuOP.1\nToplantı Kimliği: 913 1619 3877\nParola: 863923
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:İTÜ-Tongji Web Semineri 30 dakika içinde başlıyor (Prof. Dr. Halit Özen)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
