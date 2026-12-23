@@ -20,24 +20,30 @@
 
     <style>
         :root {
-            --bg-primary: #0a0a0f;
-            --bg-secondary: #12121a;
-            --bg-tertiary: #1a1a25;
-            --gold: #c9a962;
-            --gold-light: #e4c987;
-            --gold-dark: #9a7b3e;
-            --blue: #1e3a5f;
-            --blue-light: #2d5a8a;
-            --text-primary: #ffffff;
-            --text-secondary: #a0a0b0;
-            --text-muted: #6e6e80;
-            --line: rgba(255, 255, 255, 0.07);
-            --gold-a05: rgba(201, 169, 98, 0.05);
-            --gold-a10: rgba(201, 169, 98, 0.10);
-            --gold-a15: rgba(201, 169, 98, 0.15);
-            --gold-a20: rgba(201, 169, 98, 0.22);
-            --gold-a30: rgba(201, 169, 98, 0.34);
-            --green: #5fd38d;
+            /* Official İTÜ İnşaat Mühendisliği (insmuh.itu.edu.tr) Color Palette */
+            --bg-primary: #ffffff;
+            --bg-secondary: #f5f8fe;
+            --bg-tertiary: #edf3fc;
+            --itu-navy: #002d62;
+            --itu-navy-dark: #00162f;
+            --itu-navy-mid: #062a54;
+            --itu-blue: #3b8cea;
+            --itu-blue-dark: #1d6fd1;
+            --gold: #d9a520;
+            --gold-light: #fbd047;
+            --gold-dark: #b38314;
+            --blue: #002d62;
+            --blue-light: #3b8cea;
+            --text-primary: #002d62;
+            --text-secondary: #3b4659;
+            --text-muted: #64748b;
+            --line: #e1e6e8;
+            --gold-a05: rgba(59, 140, 234, 0.06);
+            --gold-a10: rgba(59, 140, 234, 0.12);
+            --gold-a15: rgba(0, 45, 98, 0.14);
+            --gold-a20: rgba(0, 45, 98, 0.22);
+            --gold-a30: rgba(59, 140, 234, 0.35);
+            --green: #22c55e;
         }
 
         * {
@@ -2056,6 +2062,450 @@
             .talks li { grid-template-columns: 1fr; gap: 0.5rem; }
             .nav-brand-text { display: none; }
         }
+
+        /* ═══════════════════════════════════════════════════════════════════════
+         *  İTÜ İNŞAAT MÜHENDİSLİĞİ KURUMSAL RENK PALETİ (insmuh.itu.edu.tr)
+         *  Lacivert #002d62 | Koyu Lacivert #00162f | İTÜ Mavi #3b8cea
+         *  İTÜ Altın #fbd047 | Buz Mavisi #f5f8fe | Beyaz #ffffff | Çizgi #e1e6e8
+         * ═══════════════════════════════════════════════════════════════════════ */
+        body {
+            background: #ffffff;
+            color: #25292f;
+        }
+
+        .preloader {
+            background: var(--itu-navy-dark);
+        }
+        .preloader-logo {
+            color: var(--gold-light);
+        }
+
+        .cursor { border-color: var(--itu-blue); }
+        .cursor-follower { background: var(--itu-blue); }
+
+        /* Navbar — İTÜ Kurumsal Lacivert */
+        nav {
+            background: rgba(0, 33, 73, 0.72);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        nav.scrolled {
+            background: rgba(0, 45, 98, 0.97);
+            border-bottom: 2px solid var(--itu-blue);
+            box-shadow: 0 6px 24px rgba(0, 22, 47, 0.22);
+        }
+        .nav-brand-text strong { color: #ffffff; }
+        .nav-brand-text span { color: #bcd6f7; }
+        .nav-links a { color: rgba(255, 255, 255, 0.86); }
+        .nav-links a:hover { color: var(--gold-light); }
+        .nav-links a::after { background: var(--gold-light); }
+        .lang-switch {
+            border-color: rgba(255, 255, 255, 0.28);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .lang-btn { color: rgba(255, 255, 255, 0.85); }
+        .lang-btn.active {
+            background: var(--gold-light);
+            color: var(--itu-navy-dark);
+        }
+        .nav-cta {
+            border-color: var(--gold-light);
+            color: var(--gold-light);
+        }
+        .nav-cta:hover {
+            background: var(--gold-light);
+            color: var(--itu-navy-dark);
+        }
+        .hamburger span { background: #ffffff; }
+        .mobile-menu { background: rgba(0, 22, 47, 0.98); }
+        .mobile-menu a { color: #ffffff; }
+        .mobile-menu a.gold { color: var(--gold-light); }
+
+        /* Hero — İTÜ Resmi Lacivert (#00162f → #002d62) */
+        .hero {
+            background: var(--itu-navy-dark);
+            color: #ffffff;
+        }
+        .hero-bg::before {
+            background: linear-gradient(135deg,
+                rgba(0, 22, 47, 0.95) 0%,
+                rgba(0, 45, 98, 0.90) 55%,
+                rgba(6, 42, 84, 0.96) 100%);
+        }
+        .hero-pattern {
+            background-image:
+                linear-gradient(rgba(59, 140, 234, 0.45) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(59, 140, 234, 0.45) 1px, transparent 1px);
+            opacity: 0.06;
+        }
+        .hero-glow-1 { background: var(--itu-blue); opacity: 0.22; }
+        .hero-glow-2 { background: var(--gold-light); opacity: 0.12; }
+        .hero-numeral { -webkit-text-stroke: 1px rgba(255, 255, 255, 0.07); }
+
+        .status-pill {
+            background: rgba(59, 140, 234, 0.18);
+            border: 1px solid rgba(59, 140, 234, 0.45);
+            color: #dbeafe;
+        }
+        .status-dot { background: #5aca57; }
+        .hero-title { color: #ffffff; }
+        .hero-title .year { color: #bcd6f7; }
+        .hero-title .year b { color: var(--gold-light); }
+        .hero-title .name {
+            background: linear-gradient(135deg, #ffffff 0%, var(--gold-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-subtitle { color: #d6e4f5; }
+        .hero-subtitle strong { color: #ffffff; }
+        .hero-meta-item > i {
+            background: rgba(59, 140, 234, 0.2);
+            border-color: rgba(59, 140, 234, 0.4);
+            color: var(--gold-light);
+        }
+        .hero-meta-item span { color: #9ec0e6; }
+        .hero-meta-item strong { color: #ffffff; }
+        .hero-meta-item small { color: #c7dcf5; }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--itu-blue) 0%, var(--itu-blue-dark) 100%);
+            color: #ffffff;
+            box-shadow: 0 10px 30px rgba(59, 140, 234, 0.35);
+        }
+        .btn-primary:hover {
+            box-shadow: 0 14px 40px rgba(59, 140, 234, 0.5);
+        }
+        .hero .btn-secondary {
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.38);
+        }
+        .hero .btn-secondary:hover {
+            border-color: var(--gold-light);
+            color: var(--gold-light);
+        }
+
+        /* Hero Countdown Card — Derin İTÜ Lacivert Cam Kart */
+        .hero-card {
+            background: linear-gradient(155deg, rgba(0, 33, 73, 0.92), rgba(0, 22, 47, 0.96));
+            border: 1px solid rgba(59, 140, 234, 0.32);
+            color: #ffffff;
+        }
+        .hero-card::before {
+            background: linear-gradient(90deg, var(--itu-blue), var(--gold-light), var(--itu-blue));
+        }
+        .hero-card-badge {
+            background: var(--gold-light);
+            color: var(--itu-navy-dark);
+        }
+        .card-label { color: var(--gold-light); }
+        .card-label::before { background: var(--gold-light); }
+        .countdown-value { color: #ffffff; }
+        .countdown-unit { color: #9ec0e6; }
+        .countdown-sep { color: var(--itu-blue); opacity: 0.7; }
+        .next-spotlight {
+            background: rgba(59, 140, 234, 0.12);
+            border: 1px solid rgba(59, 140, 234, 0.3);
+        }
+        .next-spotlight-date { color: var(--gold-light); }
+        .next-spotlight-speaker { color: #ffffff; }
+        .next-spotlight-title { color: #d6e4f5; }
+        .next-spotlight-thumb { border-color: rgba(251, 208, 71, 0.5); }
+        .hero-card .btn-mini {
+            background: var(--gold-light);
+            color: var(--itu-navy-dark);
+        }
+        .hero-card .btn-mini.ghost {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.25);
+        }
+        .mini-list-title { color: #9ec0e6; }
+        .mini-schedule li { border-bottom-color: rgba(255, 255, 255, 0.1); }
+        .mini-schedule li.is-next { background: rgba(59, 140, 234, 0.18); }
+        .ms-date { color: var(--gold-light); }
+        .ms-speaker { color: #ffffff; }
+        .ms-topic { color: #adc7e6; }
+        .ms-dot { background: rgba(59, 140, 234, 0.55); }
+        .mini-schedule li.is-next .ms-dot { background: #5aca57; box-shadow: 0 0 8px rgba(90, 202, 87, 0.75); }
+        .hero-card-footer { border-top-color: rgba(255, 255, 255, 0.12); }
+        .hero-card-zoom { color: #bcd6f7; }
+        .hero-card-zoom strong { color: var(--gold-light); }
+
+        /* Archive Strip — Açık Buz Mavisi */
+        .archive-strip {
+            background: #eaf2fd;
+            border-top: 1px solid #d4e3f7;
+            border-bottom: 1px solid #d4e3f7;
+        }
+        .archive-strip-icon {
+            background: var(--itu-navy);
+            border-color: var(--itu-navy);
+            color: var(--gold-light);
+        }
+        .archive-strip-text strong { color: var(--itu-navy); }
+        .archive-strip-text span { color: #475569; }
+        .archive-link {
+            color: var(--itu-navy);
+            border-color: var(--itu-navy);
+            background: #ffffff;
+        }
+        .archive-link:hover {
+            background: var(--itu-navy);
+            color: #ffffff;
+        }
+
+        /* Content Sections — Beyaz & İTÜ Buz Mavisi (#f5f8fe) */
+        .section { background: #ffffff; color: #25292f; }
+        .section.alt {
+            background: #f5f8fe;
+            border-top: 1px solid #e1e6e8;
+            border-bottom: 1px solid #e1e6e8;
+        }
+        .section-label { color: var(--itu-blue-dark); }
+        .section-title { color: var(--itu-navy); }
+        .section-title em { color: var(--itu-blue-dark); }
+        .section-lead { color: #4b5563; }
+
+        /* About Section */
+        .about-brand-card {
+            background: #f5f8fe;
+            border: 1px solid #dce6f5;
+            box-shadow: 0 10px 30px rgba(0, 45, 98, 0.06);
+        }
+        .about-brand-card::after { border-color: rgba(0, 45, 98, 0.07); }
+        .partner-logos-box {
+            border: 1px solid #e1e6e8;
+            box-shadow: 0 4px 12px rgba(0, 45, 98, 0.05);
+        }
+        .partner-x { color: var(--itu-blue-dark); }
+        .zoom-access-box {
+            background: linear-gradient(135deg, var(--itu-navy) 0%, var(--itu-navy-dark) 100%);
+            border: 1px solid var(--itu-navy);
+            color: #ffffff;
+        }
+        .zoom-access-box h4 { color: var(--gold-light); }
+        .zoom-cred { color: #cfe2fa; }
+        .zoom-cred strong { color: #ffffff; }
+        .zoom-access-box .btn-mini {
+            background: var(--itu-blue);
+            color: #ffffff;
+        }
+        .zoom-access-box .btn-mini.ghost {
+            background: rgba(255, 255, 255, 0.12);
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.28);
+        }
+        .about-content p { color: #3b4659; }
+        .about-stats { border-color: #e1e6e8; }
+        .stat-value { color: var(--itu-navy); }
+        .stat-label { color: #5a6678; }
+        .btn-download {
+            background: #f5f8fe;
+            border: 1px solid #d4e3f7;
+        }
+        .btn-download:hover {
+            border-color: var(--itu-blue);
+            background: #eaf2fd;
+        }
+        .btn-download > i { color: var(--itu-blue-dark); }
+        .btn-download span small { color: #64748b; }
+        .btn-download span strong { color: var(--itu-navy); }
+
+        /* Program Filter & Cards */
+        .filter-btn {
+            background: #ffffff;
+            border: 1px solid #d4dfec;
+            color: #3b4659;
+        }
+        .filter-btn:hover {
+            border-color: var(--itu-blue);
+            color: var(--itu-navy);
+        }
+        .filter-btn.active {
+            background: var(--itu-navy);
+            border-color: var(--itu-navy);
+            color: #ffffff;
+        }
+
+        .seminar-card {
+            background: #ffffff;
+            border: 1px solid #e1e6e8;
+            box-shadow: 0 4px 16px rgba(0, 45, 98, 0.05);
+        }
+        .seminar-card:hover {
+            border-color: var(--itu-blue);
+            box-shadow: 0 12px 28px rgba(0, 45, 98, 0.11);
+        }
+        .seminar-card.is-next {
+            border-color: var(--itu-blue);
+            background: linear-gradient(145deg, #ffffff 0%, #f0f6ff 100%);
+            box-shadow: 0 10px 28px rgba(59, 140, 234, 0.14);
+        }
+        .seminar-card.is-next::before { background: var(--itu-blue); }
+        .seminar-card.is-past { opacity: 0.92; background: #fafcff; }
+
+        .sem-date-box {
+            background: #f5f8fe;
+            border: 1px solid #d4e3f7;
+            color: var(--itu-navy);
+        }
+        .seminar-card.is-next .sem-date-box {
+            background: var(--itu-navy);
+            color: #ffffff;
+            border-color: var(--itu-navy);
+        }
+        .sem-month { color: var(--itu-blue-dark); }
+        .seminar-card.is-next .sem-month { color: var(--gold-light); }
+
+        .pill-next { background: #e6f7e6; color: #166534; border-color: #bbf7d0; }
+        .pill-upcoming { background: #eaf2fd; color: var(--itu-navy); border-color: #c5dcf9; }
+        .pill-past { background: #f1f5f9; color: #475569; border-color: #e2e8f0; }
+        .pill-itu { background: var(--itu-navy); color: #ffffff; border-color: var(--itu-navy); }
+        .pill-tu { background: #fef7db; color: #7a5700; border-color: #f4d675; }
+
+        .sem-title { color: var(--itu-navy); }
+        .sem-title-sub { color: #475569; }
+        .sem-speaker-row { color: var(--itu-blue-dark); }
+        .sem-speaker-row span.aff { color: #64748b; }
+
+        .card-btn {
+            background: #f5f8fe;
+            border: 1px solid #d4e3f7;
+            color: var(--itu-navy);
+        }
+        .card-btn:hover {
+            background: var(--itu-navy);
+            border-color: var(--itu-navy);
+            color: #ffffff;
+        }
+        .card-btn.primary {
+            background: var(--itu-blue);
+            border-color: var(--itu-blue);
+            color: #ffffff;
+        }
+        .card-btn.primary:hover {
+            background: var(--itu-navy);
+            border-color: var(--itu-navy);
+            color: #ffffff;
+        }
+        .card-btn.video-soon {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+            color: #64748b;
+        }
+        .card-btn.video-soon:hover {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+            color: #64748b;
+        }
+
+        /* Recordings & Archive Section */
+        .recordings-banner {
+            background: #f5f8fe;
+            border: 1px solid #d4e3f7;
+            border-left: 4px solid var(--itu-blue);
+        }
+        .recordings-banner i {
+            background: var(--itu-navy);
+            color: var(--gold-light);
+        }
+        .recordings-banner h3 { color: var(--itu-navy); }
+        .recordings-banner p { color: #3b4659; }
+
+        .series-card {
+            background: #f5f8fe;
+            border: 1px solid #dce6f5;
+        }
+        .series-head { border-bottom-color: #d4e3f7; }
+        .series-badge {
+            background: var(--itu-navy);
+            color: var(--gold-light);
+        }
+        .series-title h3 { color: var(--itu-navy); }
+        .series-title span { color: #5a6678; }
+        .series-done {
+            background: #e6f7e6;
+            color: #166534;
+            border-color: #bbf7d0;
+        }
+        .talks li { border-bottom-color: #dce6f5; }
+        .talk-date { color: var(--itu-navy); }
+        .talk-date small { color: #64748b; }
+        .talk-title { color: #1e293b; }
+        .talk-speakers { color: #475569; }
+        .video-chip {
+            border-color: #cbd5e1;
+            color: #64748b;
+            background: #ffffff;
+        }
+        .video-chip.ready {
+            border-color: var(--itu-blue);
+            background: var(--itu-blue);
+            color: #ffffff;
+        }
+        .video-chip.ready:hover {
+            background: var(--itu-navy);
+            border-color: var(--itu-navy);
+            color: #ffffff;
+        }
+
+        .side-card {
+            background: #ffffff;
+            border: 1px solid #dce6f5;
+            box-shadow: 0 4px 14px rgba(0, 45, 98, 0.05);
+        }
+        .side-card:hover { border-color: var(--itu-blue); }
+        .side-icon { color: var(--itu-blue-dark); }
+        .side-card h4 { color: var(--itu-navy); }
+        .side-card p { color: #475569; }
+        .side-go { color: var(--itu-blue-dark); }
+
+        /* Footer — Resmi İTÜ Lacivert Alt Bant */
+        footer {
+            background: linear-gradient(180deg, var(--itu-navy) 0%, var(--itu-navy-dark) 100%);
+            border-top: 3px solid var(--itu-blue);
+            color: #ffffff;
+        }
+        .footer-logo span { color: #ffffff; }
+        .footer-brand p { color: #bcd6f7; }
+        .footer-column h4 { color: var(--gold-light); }
+        .footer-column a { color: #d6e4f5; }
+        .footer-column a:hover { color: var(--gold-light); }
+        .footer-bottom { border-top-color: rgba(255, 255, 255, 0.12); }
+        .footer-bottom p { color: #9ec0e6; }
+
+        /* Modals */
+        .modal-backdrop { background: rgba(0, 22, 47, 0.82); }
+        .modal-box {
+            background: #ffffff;
+            border: 1px solid #d4e3f7;
+            color: #25292f;
+        }
+        .modal-box.lightbox, #videoModal .modal-box {
+            background: var(--itu-navy-dark);
+            border-color: rgba(59, 140, 234, 0.4);
+            color: #ffffff;
+        }
+        .modal-close {
+            background: var(--itu-navy);
+            border-color: var(--itu-navy);
+            color: #ffffff;
+        }
+        .modal-close:hover {
+            background: var(--itu-blue);
+            border-color: var(--itu-blue);
+            color: #ffffff;
+        }
+        .detail-modal-body h2 { color: var(--itu-navy); }
+        .detail-modal-body h4 { color: var(--itu-blue-dark); }
+        .detail-modal-body p { color: #3b4659; }
+
+        .toast {
+            background: var(--itu-navy);
+            color: #ffffff;
+            border: 1px solid var(--itu-blue);
+        }
     </style>
 </head>
 
@@ -2387,8 +2837,8 @@
 
                 <div class="archive-side">
                     <div class="series-card reveal" style="padding: 1.5rem;">
-                        <h4 style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--gold-light);margin-bottom:0.85rem;">
-                            <i class="fas fa-video" style="margin-right:0.45rem;"></i>
+                        <h4 style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--itu-navy);margin-bottom:0.85rem;">
+                            <i class="fas fa-video" style="margin-right:0.45rem;color:var(--itu-blue-dark);"></i>
                             <span data-i18n="rec2627Title">2026/2027 Tamamlanan Seminerler</span>
                         </h4>
                         <ul class="talks" id="completed2026List"></ul>
@@ -2940,8 +3390,8 @@
                     <div class="detail-modal-body">
                         <span class="pill pill-upcoming">${dateStr} · 15:30 TR / 20:30 CN</span>
                         <h2>${s.titleEn}</h2>
-                        ${currentLang === 'tr' ? `<p style="color:var(--gold-light);font-size:0.9rem;margin-bottom:0.6rem;">${s.titleTr}</p>` : ''}
-                        <p><strong style="color:var(--text-primary);">${s.speaker}</strong> · ${aff}</p>
+                        ${currentLang === 'tr' ? `<p style="color:var(--itu-blue-dark);font-weight:600;font-size:0.9rem;margin-bottom:0.6rem;">${s.titleTr}</p>` : ''}
+                        <p><strong style="color:var(--itu-navy);">${s.speaker}</strong> · ${aff}</p>
                         <h4>${currentLang === 'tr' ? 'Sunum Özeti' : 'Abstract'}</h4>
                         <p>${abs}</p>
                         <h4>${currentLang === 'tr' ? 'Konuşmacı Hakkında' : 'Speaker Biography'}</h4>
