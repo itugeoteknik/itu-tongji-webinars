@@ -750,19 +750,35 @@
 
         .mini-schedule li {
             display: grid;
-            grid-template-columns: 52px 1fr auto;
+            grid-template-columns: 50px 1fr auto;
             align-items: center;
-            gap: 0.75rem;
-            padding: 0.55rem 0.4rem;
+            gap: 0.65rem;
+            padding: 0.34rem 0.45rem;
             border-bottom: 1px dashed var(--line);
-            font-size: 0.82rem;
+            font-size: 0.78rem;
             cursor: pointer;
             border-radius: 6px;
-            transition: background 0.2s ease;
+            transition: background 0.2s ease, opacity 0.2s ease;
         }
 
-        .mini-schedule li:hover { background: rgba(255, 255, 255, 0.03); }
+        .mini-schedule li:hover { background: rgba(255, 255, 255, 0.04); opacity: 1; }
         .mini-schedule li:last-child { border-bottom: none; }
+
+        .mini-schedule li.is-past {
+            opacity: 0.42;
+        }
+
+        .mini-schedule li.is-past .ms-date {
+            color: var(--text-muted);
+        }
+
+        .mini-schedule li.is-past .ms-dot {
+            background: var(--text-muted);
+        }
+
+        .mini-schedule li.is-next {
+            background: rgba(201, 169, 98, 0.09);
+        }
 
         .ms-date {
             font-weight: 700;
@@ -2505,7 +2521,7 @@
                 btnViewProgram: "Seminer Programı",
                 cdLabel: "Sıradaki Seminere Kalan Süre",
                 cdDays: "Gün", cdHours: "Saat", cdMins: "Dakika", cdSecs: "Saniye",
-                miniListTitle: "Yaklaşan Seminerler",
+                miniListTitle: "2026/2027 Seminer Takvimi",
                 passLabel: "Parola",
                 stripTitle: "Geçmiş Seminer Kayıtları & 2025/2026 Serisi Arşivi",
                 stripSub: "Önceki dönem (2025/2026) ve tamamlanan 2026/2027 seminerlerinin video kayıtları bu sitede arşivlenecektir.",
@@ -2589,7 +2605,7 @@
                 btnViewProgram: "View Program",
                 cdLabel: "Countdown to Next Webinar",
                 cdDays: "Days", cdHours: "Hours", cdMins: "Mins", cdSecs: "Secs",
-                miniListTitle: "Upcoming Webinars",
+                miniListTitle: "2026/2027 Webinar Schedule",
                 passLabel: "Passcode",
                 stripTitle: "Past Webinar Recordings & 2025/2026 Series Archive",
                 stripSub: "Video recordings from the 2025/2026 season and completed 2026/2027 sessions will be archived here.",
@@ -2695,7 +2711,6 @@
         function renderHeroAndCountdown() {
             const list = computeStatuses();
             const nextSem = list.find(s => s.status === 'next') || list[list.length - 1];
-            const upcoming = list.filter(s => s.status !== 'past').slice(0, 4);
 
             // Spotlight card
             const spotWrap = document.getElementById('nextSpotlightWrap');
@@ -2721,18 +2736,21 @@
                 `;
             }
 
-            // Mini schedule
+            // Mini schedule (all 12 seminars: past muted, next highlighted, upcoming crisp)
             const miniEl = document.getElementById('heroMiniSchedule');
-            miniEl.innerHTML = upcoming.map(s => `
-                <li class="${s.status === 'next' ? 'is-next' : ''}" onclick="openDetailModal('${s.id}')">
-                    <span class="ms-date">${s.day} ${currentLang === 'tr' ? s.monthTr : s.monthEn}</span>
-                    <div class="ms-info">
-                        <div class="ms-speaker">${s.speaker}</div>
-                        <div class="ms-topic">${s.titleEn}</div>
-                    </div>
-                    <span class="ms-dot" title="${s.status === 'next' ? t('statusNext') : t('statusUpcoming')}"></span>
-                </li>
-            `).join('');
+            miniEl.innerHTML = list.map(s => {
+                const statusTitle = s.status === 'next' ? t('statusNext') : (s.status === 'past' ? t('statusPast') : t('statusUpcoming'));
+                return `
+                    <li class="is-${s.status}" onclick="openDetailModal('${s.id}')">
+                        <span class="ms-date">${s.day} ${currentLang === 'tr' ? s.monthTr : s.monthEn}</span>
+                        <div class="ms-info">
+                            <div class="ms-speaker">${s.speaker}</div>
+                            <div class="ms-topic">${s.titleEn}</div>
+                        </div>
+                        <span class="ms-dot" title="${statusTitle}"></span>
+                    </li>
+                `;
+            }).join('');
 
             window._nextSeminarDate = nextSem ? getSeminarStart(nextSem.dateIso) : null;
             tickCountdown();
