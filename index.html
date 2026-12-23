@@ -2521,7 +2521,7 @@
                 btnViewProgram: "Seminer Programı",
                 cdLabel: "Sıradaki Seminere Kalan Süre",
                 cdDays: "Gün", cdHours: "Saat", cdMins: "Dakika", cdSecs: "Saniye",
-                miniListTitle: "2026/2027 Seminer Takvimi",
+                miniListTitle: "Yaklaşan Seminerler",
                 passLabel: "Parola",
                 stripTitle: "Geçmiş Seminer Kayıtları & 2025/2026 Serisi Arşivi",
                 stripSub: "Önceki dönem (2025/2026) ve tamamlanan 2026/2027 seminerlerinin video kayıtları bu sitede arşivlenecektir.",
@@ -2605,7 +2605,7 @@
                 btnViewProgram: "View Program",
                 cdLabel: "Countdown to Next Webinar",
                 cdDays: "Days", cdHours: "Hours", cdMins: "Mins", cdSecs: "Secs",
-                miniListTitle: "2026/2027 Webinar Schedule",
+                miniListTitle: "Upcoming Webinars",
                 passLabel: "Passcode",
                 stripTitle: "Past Webinar Recordings & 2025/2026 Series Archive",
                 stripSub: "Video recordings from the 2025/2026 season and completed 2026/2027 sessions will be archived here.",
@@ -2736,10 +2736,11 @@
                 `;
             }
 
-            // Mini schedule (all 12 seminars: past muted, next highlighted, upcoming crisp)
+            // Mini schedule (all upcoming seminars)
+            const upcoming = list.filter(s => s.status !== 'past');
             const miniEl = document.getElementById('heroMiniSchedule');
-            miniEl.innerHTML = list.map(s => {
-                const statusTitle = s.status === 'next' ? t('statusNext') : (s.status === 'past' ? t('statusPast') : t('statusUpcoming'));
+            miniEl.innerHTML = upcoming.map(s => {
+                const statusTitle = s.status === 'next' ? t('statusNext') : t('statusUpcoming');
                 return `
                     <li class="is-${s.status}" onclick="openDetailModal('${s.id}')">
                         <span class="ms-date">${s.day} ${currentLang === 'tr' ? s.monthTr : s.monthEn}</span>
