@@ -2064,9 +2064,9 @@
         }
 
         /* ═══════════════════════════════════════════════════════════════════════
-         *  İTÜ İNŞAAT MÜHENDİSLİĞİ KURUMSAL RENK PALETİ (insmuh.itu.edu.tr)
-         *  Lacivert #002d62 | Koyu Lacivert #00162f | İTÜ Mavi #3b8cea
-         *  İTÜ Altın #fbd047 | Buz Mavisi #f5f8fe | Beyaz #ffffff | Çizgi #e1e6e8
+         *  İTÜ İNŞAAT MÜHENDİSLİĞİ KURUMSAL RENK PALETİ (Aydınlık Mavi & Beyaz)
+         *  İTÜ Mavi-Lacivert #0d3b75 / #164e96 | İTÜ Mavi #3b8cea
+         *  Buz Mavisi #f5f8fe | Beyaz #ffffff | Çizgi #e1e6e8
          * ═══════════════════════════════════════════════════════════════════════ */
         body {
             background: #ffffff;
@@ -2074,163 +2074,165 @@
         }
 
         .preloader {
-            background: var(--itu-navy-dark);
+            background: #0d3b75;
         }
         .preloader-logo {
-            color: var(--gold-light);
+            color: #ffffff;
         }
 
         .cursor { border-color: var(--itu-blue); }
         .cursor-follower { background: var(--itu-blue); }
 
-        /* Navbar — İTÜ Kurumsal Lacivert */
+        /* Navbar — Aydınlık İTÜ Kurumsal Mavi */
         nav {
-            background: rgba(0, 33, 73, 0.72);
+            background: rgba(13, 59, 117, 0.72);
             backdrop-filter: blur(14px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
         }
         nav.scrolled {
-            background: rgba(0, 45, 98, 0.97);
+            background: rgba(13, 59, 117, 0.97);
             border-bottom: 2px solid var(--itu-blue);
-            box-shadow: 0 6px 24px rgba(0, 22, 47, 0.22);
+            box-shadow: 0 6px 24px rgba(13, 59, 117, 0.22);
         }
         .nav-brand-text strong { color: #ffffff; }
-        .nav-brand-text span { color: #bcd6f7; }
-        .nav-links a { color: rgba(255, 255, 255, 0.86); }
-        .nav-links a:hover { color: var(--gold-light); }
-        .nav-links a::after { background: var(--gold-light); }
+        .nav-brand-text span { color: #dbeafe; }
+        .nav-links a { color: rgba(255, 255, 255, 0.9); }
+        .nav-links a:hover { color: #ffffff; }
+        .nav-links a::after { background: #ffffff; }
         .lang-switch {
-            border-color: rgba(255, 255, 255, 0.28);
-            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.35);
+            background: rgba(255, 255, 255, 0.1);
         }
-        .lang-btn { color: rgba(255, 255, 255, 0.85); }
+        .lang-btn { color: rgba(255, 255, 255, 0.9); }
         .lang-btn.active {
-            background: var(--gold-light);
-            color: var(--itu-navy-dark);
+            background: #ffffff;
+            color: #0d3b75;
         }
         .nav-cta {
-            border-color: var(--gold-light);
-            color: var(--gold-light);
+            border-color: rgba(255, 255, 255, 0.78);
+            color: #ffffff;
         }
         .nav-cta:hover {
-            background: var(--gold-light);
-            color: var(--itu-navy-dark);
+            background: #ffffff;
+            color: #0d3b75;
         }
         .hamburger span { background: #ffffff; }
-        .mobile-menu { background: rgba(0, 22, 47, 0.98); }
+        .mobile-menu { background: rgba(13, 59, 117, 0.98); }
         .mobile-menu a { color: #ffffff; }
-        .mobile-menu a.gold { color: var(--gold-light); }
+        .mobile-menu a.gold { color: #bae6fd; }
 
-        /* Hero — İTÜ Resmi Lacivert (#00162f → #002d62) */
+        /* Hero — Daha Açık & Ferah İTÜ Kurumsal Mavi */
         .hero {
-            background: var(--itu-navy-dark);
+            background: #124482;
             color: #ffffff;
         }
         .hero-bg::before {
             background: linear-gradient(135deg,
-                rgba(0, 22, 47, 0.95) 0%,
-                rgba(0, 45, 98, 0.90) 55%,
-                rgba(6, 42, 84, 0.96) 100%);
+                rgba(13, 59, 117, 0.90) 0%,
+                rgba(22, 78, 150, 0.86) 52%,
+                rgba(30, 95, 176, 0.92) 100%);
         }
         .hero-pattern {
             background-image:
-                linear-gradient(rgba(59, 140, 234, 0.45) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(59, 140, 234, 0.45) 1px, transparent 1px);
+                linear-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.35) 1px, transparent 1px);
             opacity: 0.06;
         }
-        .hero-glow-1 { background: var(--itu-blue); opacity: 0.22; }
-        .hero-glow-2 { background: var(--gold-light); opacity: 0.12; }
-        .hero-numeral { -webkit-text-stroke: 1px rgba(255, 255, 255, 0.07); }
+        .hero-glow-1 { background: #60a5fa; opacity: 0.25; }
+        .hero-glow-2 { background: #93c5fd; opacity: 0.16; }
+        .hero-numeral { -webkit-text-stroke: 1px rgba(255, 255, 255, 0.09); }
 
         .status-pill {
-            background: rgba(59, 140, 234, 0.18);
-            border: 1px solid rgba(59, 140, 234, 0.45);
-            color: #dbeafe;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.32);
+            color: #ffffff;
         }
         .status-dot { background: #5aca57; }
         .hero-title { color: #ffffff; }
-        .hero-title .year { color: #bcd6f7; }
-        .hero-title .year b { color: var(--gold-light); }
+        .hero-title .year { color: #dbeafe; }
+        .hero-title .year b { color: #ffffff; }
         .hero-title .name {
-            background: linear-gradient(135deg, #ffffff 0%, var(--gold-light) 100%);
+            background: linear-gradient(135deg, #ffffff 0%, #dbeafe 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
-        .hero-subtitle { color: #d6e4f5; }
+        .hero-subtitle { color: #e2effd; }
         .hero-subtitle strong { color: #ffffff; }
         .hero-meta-item > i {
-            background: rgba(59, 140, 234, 0.2);
-            border-color: rgba(59, 140, 234, 0.4);
-            color: var(--gold-light);
+            background: rgba(255, 255, 255, 0.16);
+            border-color: rgba(255, 255, 255, 0.28);
+            color: #ffffff;
         }
-        .hero-meta-item span { color: #9ec0e6; }
+        .hero-meta-item span { color: #cfe2fa; }
         .hero-meta-item strong { color: #ffffff; }
-        .hero-meta-item small { color: #c7dcf5; }
+        .hero-meta-item small { color: #dbeafe; }
 
         .btn-primary {
-            background: linear-gradient(135deg, var(--itu-blue) 0%, var(--itu-blue-dark) 100%);
-            color: #ffffff;
-            box-shadow: 0 10px 30px rgba(59, 140, 234, 0.35);
+            background: #ffffff;
+            color: #0d3b75;
+            box-shadow: 0 10px 28px rgba(0, 22, 47, 0.22);
         }
         .btn-primary:hover {
-            box-shadow: 0 14px 40px rgba(59, 140, 234, 0.5);
+            background: #eaf2fd;
+            box-shadow: 0 14px 36px rgba(0, 22, 47, 0.3);
         }
         .hero .btn-secondary {
             color: #ffffff;
-            border-color: rgba(255, 255, 255, 0.38);
+            border-color: rgba(255, 255, 255, 0.55);
         }
         .hero .btn-secondary:hover {
-            border-color: var(--gold-light);
-            color: var(--gold-light);
+            border-color: #ffffff;
+            background: rgba(255, 255, 255, 0.12);
+            color: #ffffff;
         }
 
-        /* Hero Countdown Card — Derin İTÜ Lacivert Cam Kart */
+        /* Hero Countdown Card — Aydınlık İTÜ Mavi Cam Kart & Beyaz Metinler */
         .hero-card {
-            background: linear-gradient(155deg, rgba(0, 33, 73, 0.92), rgba(0, 22, 47, 0.96));
-            border: 1px solid rgba(59, 140, 234, 0.32);
+            background: linear-gradient(155deg, rgba(18, 72, 138, 0.88), rgba(11, 51, 102, 0.94));
+            border: 1px solid rgba(255, 255, 255, 0.22);
             color: #ffffff;
         }
         .hero-card::before {
-            background: linear-gradient(90deg, var(--itu-blue), var(--gold-light), var(--itu-blue));
+            background: linear-gradient(90deg, #93c5fd, #ffffff, #60a5fa);
         }
         .hero-card-badge {
-            background: var(--gold-light);
-            color: var(--itu-navy-dark);
+            background: #ffffff;
+            color: #0d3b75;
         }
-        .card-label { color: var(--gold-light); }
-        .card-label::before { background: var(--gold-light); }
+        .card-label { color: #ffffff; }
+        .card-label::before { background: #ffffff; }
         .countdown-value { color: #ffffff; }
-        .countdown-unit { color: #9ec0e6; }
-        .countdown-sep { color: var(--itu-blue); opacity: 0.7; }
+        .countdown-unit { color: #cfe2fa; }
+        .countdown-sep { color: rgba(255, 255, 255, 0.55); opacity: 1; }
         .next-spotlight {
-            background: rgba(59, 140, 234, 0.12);
-            border: 1px solid rgba(59, 140, 234, 0.3);
+            background: rgba(255, 255, 255, 0.11);
+            border: 1px solid rgba(255, 255, 255, 0.22);
         }
-        .next-spotlight-date { color: var(--gold-light); }
+        .next-spotlight-date { color: #dbeafe; }
         .next-spotlight-speaker { color: #ffffff; }
-        .next-spotlight-title { color: #d6e4f5; }
-        .next-spotlight-thumb { border-color: rgba(251, 208, 71, 0.5); }
+        .next-spotlight-title { color: #e2effd; }
+        .next-spotlight-thumb { border-color: rgba(255, 255, 255, 0.45); }
         .hero-card .btn-mini {
-            background: var(--gold-light);
-            color: var(--itu-navy-dark);
+            background: #ffffff;
+            color: #0d3b75;
         }
         .hero-card .btn-mini.ghost {
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.14);
             color: #ffffff;
-            border-color: rgba(255, 255, 255, 0.25);
+            border-color: rgba(255, 255, 255, 0.35);
         }
-        .mini-list-title { color: #9ec0e6; }
-        .mini-schedule li { border-bottom-color: rgba(255, 255, 255, 0.1); }
-        .mini-schedule li.is-next { background: rgba(59, 140, 234, 0.18); }
-        .ms-date { color: var(--gold-light); }
+        .mini-list-title { color: #dbeafe; }
+        .mini-schedule li { border-bottom-color: rgba(255, 255, 255, 0.14); }
+        .mini-schedule li.is-next { background: rgba(255, 255, 255, 0.14); }
+        .ms-date { color: #ffffff; }
         .ms-speaker { color: #ffffff; }
-        .ms-topic { color: #adc7e6; }
-        .ms-dot { background: rgba(59, 140, 234, 0.55); }
-        .mini-schedule li.is-next .ms-dot { background: #5aca57; box-shadow: 0 0 8px rgba(90, 202, 87, 0.75); }
-        .hero-card-footer { border-top-color: rgba(255, 255, 255, 0.12); }
-        .hero-card-zoom { color: #bcd6f7; }
-        .hero-card-zoom strong { color: var(--gold-light); }
+        .ms-topic { color: #cfe2fa; }
+        .ms-dot { background: rgba(255, 255, 255, 0.55); }
+        .mini-schedule li.is-next .ms-dot { background: #5aca57; box-shadow: 0 0 8px rgba(90, 202, 87, 0.8); }
+        .hero-card-footer { border-top-color: rgba(255, 255, 255, 0.18); }
+        .hero-card-zoom { color: #dbeafe; }
+        .hero-card-zoom strong { color: #ffffff; }
 
         /* Archive Strip — Açık Buz Mavisi */
         .archive-strip {
@@ -2239,9 +2241,9 @@
             border-bottom: 1px solid #d4e3f7;
         }
         .archive-strip-icon {
-            background: var(--itu-navy);
-            border-color: var(--itu-navy);
-            color: var(--gold-light);
+            background: #134686;
+            border-color: #134686;
+            color: #ffffff;
         }
         .archive-strip-text strong { color: var(--itu-navy); }
         .archive-strip-text span { color: #475569; }
@@ -2280,21 +2282,21 @@
         }
         .partner-x { color: var(--itu-blue-dark); }
         .zoom-access-box {
-            background: linear-gradient(135deg, var(--itu-navy) 0%, var(--itu-navy-dark) 100%);
-            border: 1px solid var(--itu-navy);
+            background: linear-gradient(135deg, #164e96 0%, #0d3b75 100%);
+            border: 1px solid #164e96;
             color: #ffffff;
         }
-        .zoom-access-box h4 { color: var(--gold-light); }
-        .zoom-cred { color: #cfe2fa; }
+        .zoom-access-box h4 { color: #ffffff; }
+        .zoom-cred { color: #dbeafe; }
         .zoom-cred strong { color: #ffffff; }
         .zoom-access-box .btn-mini {
-            background: var(--itu-blue);
-            color: #ffffff;
+            background: #ffffff;
+            color: #0d3b75;
         }
         .zoom-access-box .btn-mini.ghost {
-            background: rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.14);
             color: #ffffff;
-            border-color: rgba(255, 255, 255, 0.28);
+            border-color: rgba(255, 255, 255, 0.35);
         }
         .about-content p { color: #3b4659; }
         .about-stats { border-color: #e1e6e8; }
@@ -2323,8 +2325,8 @@
             color: var(--itu-navy);
         }
         .filter-btn.active {
-            background: var(--itu-navy);
-            border-color: var(--itu-navy);
+            background: #134686;
+            border-color: #134686;
             color: #ffffff;
         }
 
@@ -2351,18 +2353,18 @@
             color: var(--itu-navy);
         }
         .seminar-card.is-next .sem-date-box {
-            background: var(--itu-navy);
+            background: #134686;
             color: #ffffff;
-            border-color: var(--itu-navy);
+            border-color: #134686;
         }
         .sem-month { color: var(--itu-blue-dark); }
-        .seminar-card.is-next .sem-month { color: var(--gold-light); }
+        .seminar-card.is-next .sem-month { color: #dbeafe; }
 
         .pill-next { background: #e6f7e6; color: #166534; border-color: #bbf7d0; }
         .pill-upcoming { background: #eaf2fd; color: var(--itu-navy); border-color: #c5dcf9; }
         .pill-past { background: #f1f5f9; color: #475569; border-color: #e2e8f0; }
-        .pill-itu { background: var(--itu-navy); color: #ffffff; border-color: var(--itu-navy); }
-        .pill-tu { background: #fef7db; color: #7a5700; border-color: #f4d675; }
+        .pill-itu { background: #134686; color: #ffffff; border-color: #134686; }
+        .pill-tu { background: #e0f2fe; color: #075985; border-color: #bae6fd; }
 
         .sem-title { color: var(--itu-navy); }
         .sem-title-sub { color: #475569; }
@@ -2375,8 +2377,8 @@
             color: var(--itu-navy);
         }
         .card-btn:hover {
-            background: var(--itu-navy);
-            border-color: var(--itu-navy);
+            background: #134686;
+            border-color: #134686;
             color: #ffffff;
         }
         .card-btn.primary {
@@ -2385,8 +2387,8 @@
             color: #ffffff;
         }
         .card-btn.primary:hover {
-            background: var(--itu-navy);
-            border-color: var(--itu-navy);
+            background: #134686;
+            border-color: #134686;
             color: #ffffff;
         }
         .card-btn.video-soon {
@@ -2407,8 +2409,8 @@
             border-left: 4px solid var(--itu-blue);
         }
         .recordings-banner i {
-            background: var(--itu-navy);
-            color: var(--gold-light);
+            background: #134686;
+            color: #ffffff;
         }
         .recordings-banner h3 { color: var(--itu-navy); }
         .recordings-banner p { color: #3b4659; }
@@ -2419,8 +2421,8 @@
         }
         .series-head { border-bottom-color: #d4e3f7; }
         .series-badge {
-            background: var(--itu-navy);
-            color: var(--gold-light);
+            background: #134686;
+            color: #ffffff;
         }
         .series-title h3 { color: var(--itu-navy); }
         .series-title span { color: #5a6678; }
@@ -2445,8 +2447,8 @@
             color: #ffffff;
         }
         .video-chip.ready:hover {
-            background: var(--itu-navy);
-            border-color: var(--itu-navy);
+            background: #134686;
+            border-color: #134686;
             color: #ffffff;
         }
 
@@ -2461,35 +2463,35 @@
         .side-card p { color: #475569; }
         .side-go { color: var(--itu-blue-dark); }
 
-        /* Footer — Resmi İTÜ Lacivert Alt Bant */
+        /* Footer — Aydınlık İTÜ Kurumsal Mavi Alt Bant */
         footer {
-            background: linear-gradient(180deg, var(--itu-navy) 0%, var(--itu-navy-dark) 100%);
+            background: linear-gradient(180deg, #164e96 0%, #0d3b75 100%);
             border-top: 3px solid var(--itu-blue);
             color: #ffffff;
         }
         .footer-logo span { color: #ffffff; }
-        .footer-brand p { color: #bcd6f7; }
-        .footer-column h4 { color: var(--gold-light); }
-        .footer-column a { color: #d6e4f5; }
-        .footer-column a:hover { color: var(--gold-light); }
-        .footer-bottom { border-top-color: rgba(255, 255, 255, 0.12); }
-        .footer-bottom p { color: #9ec0e6; }
+        .footer-brand p { color: #dbeafe; }
+        .footer-column h4 { color: #ffffff; }
+        .footer-column a { color: #dbeafe; }
+        .footer-column a:hover { color: #ffffff; text-decoration: underline; }
+        .footer-bottom { border-top-color: rgba(255, 255, 255, 0.18); }
+        .footer-bottom p { color: #cfe2fa; }
 
         /* Modals */
-        .modal-backdrop { background: rgba(0, 22, 47, 0.82); }
+        .modal-backdrop { background: rgba(13, 59, 117, 0.78); }
         .modal-box {
             background: #ffffff;
             border: 1px solid #d4e3f7;
             color: #25292f;
         }
         .modal-box.lightbox, #videoModal .modal-box {
-            background: var(--itu-navy-dark);
-            border-color: rgba(59, 140, 234, 0.4);
+            background: #0d3b75;
+            border-color: rgba(255, 255, 255, 0.3);
             color: #ffffff;
         }
         .modal-close {
-            background: var(--itu-navy);
-            border-color: var(--itu-navy);
+            background: #134686;
+            border-color: #134686;
             color: #ffffff;
         }
         .modal-close:hover {
@@ -2502,7 +2504,7 @@
         .detail-modal-body p { color: #3b4659; }
 
         .toast {
-            background: var(--itu-navy);
+            background: #134686;
             color: #ffffff;
             border: 1px solid var(--itu-blue);
         }
